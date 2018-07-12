@@ -1,1 +1,1 @@
-Welcome to the aquatic-ecosystem-model-library wiki!
+Welcome to the Aquatic Ecosystem Model Library!
