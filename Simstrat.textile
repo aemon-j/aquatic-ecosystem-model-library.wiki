@@ -1,16 +1,12 @@
 
 |_\2. General Information|
-|{width:200px}. Acronym of the model | EFLM   |
-| Full name of the model| Example Fantastic Lake Model |
-| Type of the model | [ ] Hydrodynamic [ ] |
-|   | [X] Whole Ecosystem|
-|   | [  ] Subpart of the Ecosystem |
-| Supported platforms  | [X] Windows|
-|   | [ ] Mac |
-|   | !https://github.com/robertladwig/wikitest/blob/master/whitesquare.PNG! Linux |
-| Programming Language  | Fortran90  |
-| Still maintained | [ ] Yes, by: ______________ [ ] No  |
-| Most recent version  | 0.9a |
+|{width:200px}. Acronym of the model | Simstrat|
+| Full name of the model|Simstrat |
+| Type of the model | Hydrodynamic|
+| Supported platforms  | Windows, Mac, Linux|
+| Programming Language  | Fortran  |
+| Still maintained | Yes, by: EAWAG |
+| Most recent version  |Version 1.3 (2017). Work on Version 2.0 |
 |_\2. Model structure  |
 |\2. [ ] Needs compilation  [  ] Executablaes are available |
 |\2. [ ] 0D  [ ] 1D  [  ] 2D (horizontal)  [ ] 2D vertical  [ ] 3D |
