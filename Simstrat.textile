@@ -27,4 +27,11 @@
 The model can be coupled to biogeochemical models using FABM, which has been done so far with AED and AQUASIM. |
 | Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
 Also Goudsmit et al. (2002) contains much information. |
+|_\2. Model characteristics |
+| Input variables | Obligatory: - Meteorological forcing (Wind speed (u and v), air temperature, solar radiation, vapour pressure, cloud cover) to calculate heat fluxes OR the heat fluxes themselves
+- 1D Bathymetry
+- Initial conditions: water velocity, water temperature, salinity.
+- Adsorption coefficient
 
+Optional: - Stream inflow discharge, temperature and salinity and outflow discharge
+ |
