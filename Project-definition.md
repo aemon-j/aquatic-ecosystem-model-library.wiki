@@ -1,1 +1,2 @@
-Welcome to the Aquatic Ecosystem Model Library!
+What was our motivation?
+What's the aim?
