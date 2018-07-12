@@ -1,8 +1,5 @@
 Here is an overview of all models currently described and analyzed:
 
-|{width:200px}. Type | Model|
+|{width:500px}. Type | Model|
 | Hydrodynamic |"Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat|
 
-| Type | Model |
-| ------------- | ------------- |
-| Hydrodynamic  | [Simstrat](https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat) |
