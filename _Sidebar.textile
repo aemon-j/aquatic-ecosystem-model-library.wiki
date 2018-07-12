@@ -3,10 +3,12 @@
 "How can I participate?":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/How-can-I-participate%3F
 "Models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
 * AED2
+* CAEDYM
 * FABM-PCLake
 * FLake
 * GLM
 * PCLake
+* SALMO
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
 
 
