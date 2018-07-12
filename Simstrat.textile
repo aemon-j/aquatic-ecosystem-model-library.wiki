@@ -22,9 +22,9 @@
 3. Edit or Upload input forcing files in correct format
 4. Compile the FORTRAN code
 5. Run the created .exe (or .out) file.
-6. Find your results in the output file
- |
-
-|_\2. Test for multiple lines |
-| Background knowledge to run the model | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. |
+6. Find your results in the output file |
+|\2. Simstrat is a 1D hydrodynamic model, solving a k-epsilon turbulence scheme between predefined layers. It includes equations to account for internal seiches. For all formulas and included processes, see Goudsmit et al. (2002).
+The model can be coupled to biogeochemical models using FABM, which has been done so far with AED and AQUASIM. |
+| Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
+Also Goudsmit et al. (2002) contains much information. |
 
