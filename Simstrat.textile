@@ -63,7 +63,7 @@ Brunt-Väisälä frequency|
 | How can someone get access to this model| "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat |
 |_\2. Miscellaneous|
 | Comments | The ice module is finished and available, but not yet in the Github version and the paper is in publication. Contact: Marjorie Perroud, University of Geneva. |
-|_\2. *Form was update 2018-06-09* |
+|_\2. *Form was updated: 2018-06-09* |
 
 Reference list:
 
