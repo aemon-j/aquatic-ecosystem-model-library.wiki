@@ -1,7 +1,13 @@
 "Home":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki
 "Project definition":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Project-definition
-How can I participate?
+"How can I participate?":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/How-can-I-participate%3F
 "Models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
+* AED2
+* FABM-PCLake
+* FLake
+* GLM
+* PCLake
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
+
 
 
