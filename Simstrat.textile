@@ -63,7 +63,10 @@ Brunt-Väisälä frequency|
 | How can someone get access to this model| "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat |
 |_\2. Miscellaneous|
 | Comments | The ice module is finished and available, but not yet in the Github version and the paper is in publication. Contact: Marjorie Perroud, University of Geneva. |
-| Reference list | Doan, P. T. K., Némery, J., Schmid, M., & Gratiot, N. (2015). Eutrophication of turbid tropical reservoirs: scenarios of evolution of the reservoir of Cointzio, Mexico. Ecological informatics, 29, 192-205.
+|_\2. *Form was update 2018-06-09* |
+
+Reference list:
+Doan, P. T. K., Némery, J., Schmid, M., & Gratiot, N. (2015). Eutrophication of turbid tropical reservoirs: scenarios of evolution of the reservoir of Cointzio, Mexico. Ecological informatics, 29, 192-205.
 
 Goudsmit, G. H., Burchard, H., Peeters, F., & Wüest, A. (2002). Application of k‐ϵ turbulence models to enclosed basins: The role of internal seiches. Journal of Geophysical Research: Oceans, 107(C12).
 
@@ -86,7 +89,6 @@ Stepanenko, V. M., Martynov, A., Jöhnk, K. D., Subin, Z. M., Perroud, M., Fang,
 Stepanenko, V., Jöhnk, K. D., Machulskaya, E., Perroud, M., Subin, Z., Nordbo, A., ... & Mironov, D. (2014). Simulation of surface energy fluxes and stratification of a small boreal lake by a set of one-dimensional models. Tellus A: Dynamic Meteorology and Oceanography, 66(1), 21389.
 
 Thiery, W. I. M., Stepanenko, V. M., Fang, X., Jöhnk, K. D., Li, Z., Martynov, A., ... & Van Lipzig, N. P. (2014). LakeMIP Kivu: evaluating the representation of a large, deep tropical lake by a set of one-dimensional lake models. Tellus A: Dynamic Meteorology and Oceanography, 66(1), 21390. |
-|_\2. *Form was update 2018-06-09* |
 
 
 
