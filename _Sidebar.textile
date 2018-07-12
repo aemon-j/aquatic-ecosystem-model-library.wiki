@@ -1,7 +1,7 @@
 "Home":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki
 "Project definition":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Project-definition
 How can I participate?
-"Models":https://github.com/robertladwig/wikitest/wiki/Models
-* SimStrat
+"Models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
+* "SimStrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
 
 
