@@ -28,8 +28,31 @@ The model can be coupled to biogeochemical models using FABM, which has been don
 | Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
 Also Goudsmit et al. (2002) contains much information. |
 |_\2. Model characteristics |
-| Input variables | Obligatory: - Meteorological forcing (Wind speed (u and v), air temperature, solar radiation, vapour pressure, cloud cover) to calculate heat fluxes OR the heat fluxes themselves
+| Input variables | *Obligatory*: - Meteorological forcing (Wind speed (u and v), air temperature, solar radiation, vapour pressure, cloud cover) to calculate heat fluxes OR the heat fluxes themselves
 - 1D Bathymetry
 - Initial conditions: water velocity, water temperature, salinity.
 - Adsorption coefficient
-Optional: - Stream inflow discharge, temperature and salinity and outflow discharge |
+*Optional*: - Stream inflow discharge, temperature and salinity and outflow discharge |
+| Input file format  | ASCII|
+|Output variables  | User-choice:
+Water temperature at user-defined depths
+Water velocity
+Salinity
+Turbulence
+Seiching
+Brunt-Väisälä frequency|
+| Output file format | ASCII |
+| Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled with biogeochemical modules using FABM.|
+|Model structure/mathematical framework | K-epsilon, which solves 2 transport equations (PDEs)|
+| Temporal resolution | Default setting is 10 minutes. Model become unstable for Lake Geneva below 1 minute.|
+| Minimal spatial resolution | (Vertical) 1m and 0.75m have been tested & acknowledged for Lake Geneva.|
+| Variables needing calibration | - 2 seiching parameters
+- Surface drag coefficient|
+|_\2. Has successfully been used in: |
+|_\2. Has successfully been used in: |
+
+
+
+
+
+
