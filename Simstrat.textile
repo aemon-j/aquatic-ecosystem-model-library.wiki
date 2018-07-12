@@ -66,6 +66,7 @@ Brunt-Väisälä frequency|
 |_\2. *Form was update 2018-06-09* |
 
 Reference list:
+
 Doan, P. T. K., Némery, J., Schmid, M., & Gratiot, N. (2015). Eutrophication of turbid tropical reservoirs: scenarios of evolution of the reservoir of Cointzio, Mexico. Ecological informatics, 29, 192-205.
 
 Goudsmit, G. H., Burchard, H., Peeters, F., & Wüest, A. (2002). Application of k‐ϵ turbulence models to enclosed basins: The role of internal seiches. Journal of Geophysical Research: Oceans, 107(C12).
