@@ -32,6 +32,4 @@ Also Goudsmit et al. (2002) contains much information. |
 - 1D Bathymetry
 - Initial conditions: water velocity, water temperature, salinity.
 - Adsorption coefficient
-
-Optional: - Stream inflow discharge, temperature and salinity and outflow discharge
- |
+Optional: - Stream inflow discharge, temperature and salinity and outflow discharge |
