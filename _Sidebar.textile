@@ -4,7 +4,7 @@
 "Models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
 * AED2
 * CAEDYM
-* FABM-PCLake
+* "FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake
 * FLake
 * GLM
 * PCLake
