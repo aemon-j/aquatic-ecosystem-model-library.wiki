@@ -2,7 +2,7 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 
 |_\2. Explanations and comments to the model entries|
 | How do the model types differ from each other? |*Hydrodynamic*: Simulation of water motions
-*Ecosystem*: Simulation of water motions and ecological processes (incl. water quality, trophic interactions)
+*Ecosystem*: Simulation of ecological processes (incl. water quality, trophic interactions)
 *Subpart*: Focus is on a certain trophic level|
 |_\2. How can I imagine the model structure?|
 |\2. !https://raw.githubusercontent.com/aemon-j/aquatic-ecosystem-model-library/master/model-dimensions.png!|
