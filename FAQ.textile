@@ -10,9 +10,10 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 *Euler structure*: Thickness of each model layer is fixed |
 | What are the types of input variables? |*Obligatory*: State variables that are crucial to run the model
 *Optional*: State variables that can be added to reduce model assumptions|
-| What are these input file formats? |*"ASCII":https://en.wikipedia.org/wiki/ASCII*: Standard code for electronic communcation, easily readable with a text editor 
+| What are these different file formats? |*"ASCII":https://en.wikipedia.org/wiki/ASCII*: Standard code for electronic communcation, easily readable with a text editor 
 *".netcdf":https://en.wikipedia.org/wiki/NetCDF*: Network common data format, written in binary and mostly used in scientific applications 
 *".csv":https://en.wikipedia.org/wiki/Comma-separated_values*: Comma-separated values, plain text, used to easily store tabular data
 *".xls":https://en.wikipedia.org/wiki/Microsoft_Excel*: Spreadsheet data from Microsoft Excel|
+| What are these mathematical frameworks? |*ODE*: Ordinary differential equations like dx/dt=x
+*PDE*: Partial differential equations like the heat equation du/dt - a ( d²u/dx² + d²u/dy² ) = 0|
 
-*.xls*: State variables that can be added to reduce model assumptions|
