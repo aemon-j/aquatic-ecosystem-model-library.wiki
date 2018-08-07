@@ -18,7 +18,7 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 *PDE*: Partial differential equations like the heat equation du/dt - a ( d²u/dx² + d²u/dy² ) = 0|
 | What is the calibration step? |Fitting simulated data to observed data, mostly followed by a validation step in which the model fit is checked for a different simulated time period|
 | What do you mean by shallow and deep? |Not clearly defined, for most applications a lake/reservoir with a mean depth below 10 m can be declared as shallow|
-| What are the meanings of the trophic criteria? |*Oligotrophic*: Low concentrations of nutrients and low primary production
+| What are the meanings of the "trophic criteria":https://en.wikipedia.org/wiki/Trophic_state_index#Trophic_classifications? |*Oligotrophic*: Low concentrations of nutrients and low primary production
 *Mesotrophic* Intermediate concentrations of nutrients and moderate primary productivity:
 *Eutrophic*: High concentrations of nutrients and high primary productivity causing oxygen depletion|
 | What are internal waves?| Oscillatings "gravity waves":https://en.wikipedia.org/wiki/Internal_wave that occur in stratified surface water bodies, similar to "seiches":https://en.wikipedia.org/wiki/Seiche| 
