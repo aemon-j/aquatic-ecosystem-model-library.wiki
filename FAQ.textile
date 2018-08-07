@@ -16,4 +16,6 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 *".xls":https://en.wikipedia.org/wiki/Microsoft_Excel*: Spreadsheet data from Microsoft Excel|
 | What are these mathematical frameworks? |*ODE*: Ordinary differential equations like dx/dt=x
 *PDE*: Partial differential equations like the heat equation du/dt - a ( d²u/dx² + d²u/dy² ) = 0|
+| What is the calibration step? |Fitting simulated data to observed data, mostly followed by a validation step in which the model fit is checked for a different simulated time period|
+| What do you mean by shallow and deep? |Not clearly defined, for most applications a lake/reservoir with a mean depth below 10 m can be declared as shallow|
 
