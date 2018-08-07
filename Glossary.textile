@@ -1,0 +1,13 @@
+|_\2. Glossary|
+|_\2. Model dimensions|
+|\2. !https://raw.githubusercontent.com/aemon-j/aquatic-ecosystem-model-library/master/model-dimensions.png!|
+|{width:200px}. Acronym of the model | Simstrat|
+| Full name of the model|Simstrat |
+| Type of the model | Hydrodynamic|
+| Supported platforms  | Windows, Mac, Linux|
+| Programming Language  | Fortran  |
+| Still maintained | Yes, by: EAWAG |
+| Most recent version  |Version 1.3 (2017). Work on Version 2.0 |
+|_\2. Model structure  |
+|\2. Needs compilation, Executables are available |
+|\2. 1D  |
