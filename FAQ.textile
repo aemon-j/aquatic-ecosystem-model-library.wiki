@@ -1,9 +1,10 @@
 This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. 
 
 |_\2. Explanations and comments to the model entries|
-| Type of model |Hydrodynamic: Simulation of water motions
-Ecosystem: Simulation of water motions and ecological processes (incl. water quality, trophic interactions)|
-|_\2. Model dimensions|
+| How do the model types differ from each other? |*Hydrodynamic*: Simulation of water motions
+*Ecosystem*: Simulation of water motions and ecological processes (incl. water quality, trophic interactions)
+*Subpart*: Focus is on a certain trophic level|
+|_\2. How can I imagine the model structure?|
 |\2. !https://raw.githubusercontent.com/aemon-j/aquatic-ecosystem-model-library/master/model-dimensions.png!|
-|{width:200px}. Model structure| Lagrandian structure: Model layers act as 'control volumes' and can modify their thickness
-Euler structure: Thickness of each model layer is fixed |
+|{width:200px}. How are the widths of each layer formulated?| *Lagrandian structure*: Model layers act as 'control volumes' and can modify their thickness
+*Euler structure*: Thickness of each model layer is fixed |
