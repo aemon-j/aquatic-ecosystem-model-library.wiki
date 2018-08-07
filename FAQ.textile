@@ -1,4 +1,6 @@
-|_\2. Glossary|
+This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. 
+
+|_\2. Explanations and comments to the model entries|
 | Type of model |Hydrodynamic:
 Ecosystem:|
 |_\2. Model dimensions|
