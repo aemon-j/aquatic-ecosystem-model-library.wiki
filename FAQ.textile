@@ -1,4 +1,4 @@
-This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. Please take also a look at the already uploaded model entry forms. 
+This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. Please also take a look at the already uploaded model entry forms. 
 
 |_\2. Explanations and comments to the model entries|
 | How do the model types differ from each other? |*Hydrodynamic*: Simulation of water motions
