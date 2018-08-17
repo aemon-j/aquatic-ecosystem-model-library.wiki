@@ -1,9 +1,9 @@
-This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. 
+This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. Please take also a look at the already uploaded model entry forms. 
 
 |_\2. Explanations and comments to the model entries|
 | How do the model types differ from each other? |*Hydrodynamic*: Simulation of water motions
 *Ecosystem*: Simulation of ecological processes (incl. water quality, trophic interactions)
-*Subpart*: Focus is on a certain trophic level|
+*Subpart*: Focus is on a certain part of the system, e.g. trophic level, specific chemical process (e.g. bubble ebullition)|
 |_\2. How can I imagine the model structure?|
 |\2. !https://raw.githubusercontent.com/aemon-j/aquatic-ecosystem-model-library/master/model-dimensions.png!|
 |{width:200px}. How are the widths of each layer formulated?| *Lagrangian structure*: Model layers act as 'control volumes' and can modify their thickness (flexible grid)
@@ -22,4 +22,9 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 *Mesotrophic* Intermediate concentrations of nutrients and moderate primary productivity:
 *Eutrophic*: High concentrations of nutrients and high primary productivity causing oxygen depletion|
 | What are internal waves?| Oscillating "gravity waves":https://en.wikipedia.org/wiki/Internal_wave that occur in stratified surface water bodies, similar to "seiches":https://en.wikipedia.org/wiki/Seiche| 
+| What are the differences regarding accessibility? |*Open-source*: Freely available access to source code
+*Open-to-use*: No access to source code|
+| What are examples for the processing tools? |*Pre-processing*: Aggregates automatically input and boundary conditions, e.g.
+*Post-processing*: Visualizes model results and computes additional parameters from model results, e.g. "Janet":http://www.smileconsult.de/index.php?article_id=24&clang=1 for grid and mesh generation
+"GLMr":https://github.com/GLEON/GLMr for GLM or "LakeAnalyzer":http://lakeanalyzer.gleon.org/|
 
