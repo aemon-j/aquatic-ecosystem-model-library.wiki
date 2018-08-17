@@ -25,7 +25,6 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 *Open-to-use*: No access to source code|
 | What are examples for the processing tools? |*Pre-processing*: Aggregates automatically input and boundary conditions, e.g. "Janet":http://www.smileconsult.de/index.php?article_id=24&clang=1 for grid and mesh generation
 *Post-processing*: Visualizes model results and computes additional parameters from model results, e.g. "GLMr":https://github.com/GLEON/GLMr for GLM or "LakeAnalyzer":http://lakeanalyzer.gleon.org/|
-
 |What are internal waves?| Oscillating "gravity waves":https://en.wikipedia.org/wiki/Internal_wave that occur in stratified surface water bodies, similar to "seiches":https://en.wikipedia.org/wiki/Seiche| 
 
 
