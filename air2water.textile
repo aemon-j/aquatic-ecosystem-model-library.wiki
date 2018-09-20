@@ -11,86 +11,51 @@
 |\2. 0D  |
 |_\2. Model description |
 | Model objective| A model to predict lake surface temperature using air temperature |
-| Specific application | - Simulating seasonal trends in water temperatures and stratification in deep lakes (Perroud et al., 2009; Raman Vinna et al., 2018)
-- Seasonal stratification in shallow lakes (Stepanenko et al., 2013)
-- Assessing climate change scenarios (Schwefel et al., 2016 ; Perroud & Goyette, 2010) |
-| Background knowledge needed to run model |Compile FORTRAN code. However, the code also exists in .exe and can be run through a user interface in (an old version of) MATLAB. |
-| Basic procedures| 1. Prepare a meteorological forcing file, modify default parameters (if needed), and choose the temporal et spatial resolution.
-2. Put the starting and constant values in the correct input files (bathymetry, starting temperature profile, time step, etc.)
-3. Edit or Upload input forcing files in correct format
-4. Compile the FORTRAN code
-5. Run the created .exe (or .out) file.
-6. Find your results in the output file |
-|\2. Simstrat is a 1D hydrodynamic model, solving a k-epsilon turbulence scheme between predefined layers. It includes equations to account for internal seiches. For all formulas and included processes, see Goudsmit et al. (2002).
-The model can be coupled to biogeochemical models using FABM, which has been done so far with AED and AQUASIM. |
-| Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
-Also Goudsmit et al. (2002) contains much information. |
+| Background knowledge needed to run model |Basic understanding of lake surface temperature dynamics |
+| Basic procedures| 1. Set-up inut files, as shown in the exampke test case
+2. Run the pre-processing scripts
+3. Run the executable
+4. Run post-processing scripts |
+|\2. The air2water model can be classified as a hybrid model, which combines a physically-based equation with a stochastic calibration of model parameters. In this way, the data directly inform model parameters, whose values can provide insight into the thermal behavior of the lake due to the physically based structure of the governing equation. Model parameters are calibrated using Monte Carlo techniques that exploit an optimization algorithm, with RMSE as the relevant metric. In addition, the following indexes are used for model performance evaluation: Nash-Sutcliffe Efficiency index (NSE) as a normalized metric, the mean error (ME) as a measure of the bias of simulated LSWT compared to observations, and the maximum absolute error (MaxAE) as a very stringent index particularly sensitive to outliers (see Appendix for details). |
+| Link to website/manual | "air2water Github":https://github.com/marcotoffolon/air2water|
 |_\2. Model characteristics |
-| Input variables | *Obligatory*: - Meteorological forcing (Wind speed (u and v), air temperature, solar radiation, vapour pressure, cloud cover) to calculate heat fluxes OR the heat fluxes themselves
-- 1D Bathymetry
-- Initial conditions: water velocity, water temperature, salinity.
-- Adsorption coefficient
-*Optional*: - Stream inflow discharge, temperature and salinity and outflow discharge |
+| Input variables | *Obligatory*: Air temperature at daily resolution |
 | Input file format  | ASCII|
-|Output variables  | User-choice:
-Water temperature at user-defined depths
-Water velocity
-Salinity
-Turbulence
-Seiching
-Brunt-Väisälä frequency|
+|Output variables  | Lake surface water temperature|
 | Output file format | ASCII |
-| Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled with biogeochemical modules using FABM.|
-|Model structure/mathematical framework | K-epsilon, which solves 2 transport equations (PDEs)|
-| Temporal resolution | Default setting is 10 minutes. Model become unstable for Lake Geneva below 1 minute.|
-| Minimal spatial resolution | (Vertical) 1m and 0.75m have been tested & acknowledged for Lake Geneva.|
-| Variables needing calibration | - 2 seiching parameters
-- Surface drag coefficient|
+| Biogeochemical model components | None|
+|Model structure/mathematical framework | The air2water model is a simple lumped model to predict lake surface temperature using air temperature as the only external forcing. The model is derived from the volume integrated equation of heat applied to the upper volume of the lake that is directly linked to heat exchanges with the atmosphere. |
+| Temporal resolution | Input air temperature data has to be at daily resolution|
+| Minimal spatial resolution | none|
+| Variables needing calibration | When predicting lake surface temperature, the model used air temperature and lake temperature during a calibration period. So, essentially the predicted lake temperatures are calibrated with those observed. |
 |\2. Has successfully been used in |
-| Climate Change Scenario | Perroud & Goyette (2010) Schwefel et al. (2016) |
-| Shallow Lake/Reservoir | Stepanenko et al. (2013)|
-| Deep lake/Reservoir| Perroud et al. (2009)|
-| Countries in which the model has been applied | Switzerland (e.g. Schwefel et al., 2016), Germany (Stepanenko et al., 2013), Rwanda/Congo (Thiery et al., 2014), Macedonia (Matzinger et al., 2007), USA (Wisconsin and Lake Michigan) (Stepanenko et al., 2010), Finland (Stepanenko et al., 2014), Israel (Schmid et al., 2017)|
-| Which institutes have applied the model | University of Geneva, Eawag, EPFL Lausanne|
-| Has coding for| Ice dynamics, Internal waves|
+| Climate Change Scenario | Piccolroaz S, N.C. Healey, J.D. Lenters, S.G. Schladow, S.J. Hook, G.B. Sahoo, and M. Toffolon (2017), On the predictability of lake surface temperature using air temperature in a changing climate: A case study for Lake Tahoe (U.S.A.), Limnology and Oceanography, doi:10.1002/lno.10626 |
+| Shallow Lake/Reservoir |Toffolon M., S. Piccolroaz, B. Majone, A.M. Soja, F. Peeters, M. Schmid and A. Wüest (2014), Prediction of surface water temperature from air temperature in lakes with different morphology, Limnology and Oceanography, 59(6), 2185-2202, doi:10.4319/lo.2014.59.6.2185|
+| Deep lake/Reservoir| Piccolroaz, S., M. Toffolon M., and B. Majone (2015), The role of stratification on lakes' thermal response: The case of Lake Superior, Water Resources Research, 51(10), 7878-7894, doi:10.1002/2014WR016555 |
+| Countries in which the model has been applied | USA, Canada, Italy, Switzerland, Austria, Hungary, Russia|
+| Which institutes have applied the model | University of Trento, Italy
+Eawag, Switzerland
+Austrian Institute of Technology, Austria
+University of Konstanz, Germany
+EPFL, Switzerland|
 |_\2. Accessibility |
 |\2. Open-Source|
-| Available tools for pre- and post-processing | PEST for calibration |
-| Support | There is a manual on Github |
-| Can be coupled to the following models| Through "FABM with AED":http://www.eawag.ch/en/department/surf/projects/simstrat/ or AQUASIM (Doan et al., 2015; Schmid et al., 2017). |
-| How can someone get access to this model| "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat |
+| Available tools for pre- and post-processing | Matlab scripts for pre and post-processing provided|
+| Support | Contact authors |
+| Can be coupled to the following models| Standalone model |
+| How can someone get access to this model| Download from "air2water Github":https://github.com/marcotoffolon/air2water |
 |_\2. Miscellaneous|
-| Comments | The ice module is finished and available, but not yet in the Github version and the paper is in publication. Contact: Marjorie Perroud, University of Geneva. |
-|_\2. *Form was updated: 2018-06-09* |
+| Useful tricks and hints| TThere is a working example provided on the github site. This shows how the model should be set-up for an example lake (Lake Superior)|
+|_\2. *Form was updated: 2018-09-05* |
 
 Reference list:
 
-Doan, P. T. K., Némery, J., Schmid, M., & Gratiot, N. (2015). Eutrophication of turbid tropical reservoirs: scenarios of evolution of the reservoir of Cointzio, Mexico. Ecological informatics, 29, 192-205.
+Piccolroaz S., M. Toffolon, and B. Majone (2013), A simple lumped model to convert air temperature into surface water temperature in lakes, Hydrol. Earth Syst. Sci., 17, 3323-3338, doi:10.5194/hess-17-3323-2013
 
-Goudsmit, G. H., Burchard, H., Peeters, F., & Wüest, A. (2002). Application of k‐ϵ turbulence models to enclosed basins: The role of internal seiches. Journal of Geophysical Research: Oceans, 107(C12).
+Toffolon M., S. Piccolroaz, B. Majone, A.M. Soja, F. Peeters, M. Schmid and A. Wüest (2014), Prediction of surface water temperature from air temperature in lakes with different morphology, Limnology and Oceanography, 59(6), 2185-2202, doi:10.4319/lo.2014.59.6.2185
 
-Matzinger, A., Schmid, M., Veljanoska-Sarafiloska, E., Patceva, S., Guseska, D., Wagner, B., ... & Wüest, A. (2007). Eutrophication of ancient Lake Ohrid: Global warming amplifies detrimental effects of increased nutrient inputs. Limnology and Oceanography, 52(1), 338-353.
+Piccolroaz, S., M. Toffolon, and B. Majone (2015), The role of stratification on lakes' thermal response: The case of Lake Superior, Water Resources Research, 51(10), 7878-7894, doi:10.1002/2014WR016555 
 
-Perroud, M., Goyette, S., Martynov, A., Beniston, M., & Anneville, O. (2009). Simulation of multiannual thermal profiles in deep Lake Geneva: A comparison of one‐dimensional lake models. Limnology and Oceanography, 54(5), 1574-1594.
+Piccolroaz S. (2016), Prediction of lake surface temperature using the air2water model: guidelines, challenges, and future perspectives, Advances in Oceanography and Limnology, 7:36-50, DOI: http://dx.doi.org/10.4081/aiol.2016.5791
 
-Perroud, M., & Goyette, S. (2010). Impacts of warmer climate on Lake Geneva water-temperature profiles. Boreal environment research, 15, 255-278.
-
-Råman Vinnå, L., Wüest, A., Zappa, M., Fink, G., & Bouffard, D. (2018). Tributaries affect the thermal response of lakes to climate change. Hydrology and Earth System Sciences, 22(1), 31.
-
-Schmid, M., Ostrovsky, I., & McGinnis, D. F. (2017). Role of gas ebullition in the methane budget of a deep subtropical lake: what can we learn from process‐based modeling?. Limnology and Oceanography, 62(6), 2674-2698.
-
-Schwefel, R., Gaudard, A., Wüest, A., & Bouffard, D. (2016). Effects of climate change on deep‐water oxygen and winter mixing in a deep lake (Lake Geneva)–Comparing observational findings and modeling. Water Resources Research.
-
-Stepanenko, V. M., Goyette, S., Martynov, A., Perroud, M., Fang, X., & Mironov, D. (2010). First steps of a Lake Model intercomparison project: LakeMIP. Boreal environment research, 15, 191-202.
-
-Stepanenko, V. M., Martynov, A., Jöhnk, K. D., Subin, Z. M., Perroud, M., Fang, X., . . . Goyette, S. (2013). A one-dimensional model intercomparison study of thermal regime of a shallow, turbid midlatitude lake. Geoscientific Model Development, 6(4), 1337-1352. doi:10.5194/gmd-6-1337-2013
-
-Stepanenko, V., Jöhnk, K. D., Machulskaya, E., Perroud, M., Subin, Z., Nordbo, A., ... & Mironov, D. (2014). Simulation of surface energy fluxes and stratification of a small boreal lake by a set of one-dimensional models. Tellus A: Dynamic Meteorology and Oceanography, 66(1), 21389.
-
-Thiery, W. I. M., Stepanenko, V. M., Fang, X., Jöhnk, K. D., Li, Z., Martynov, A., ... & Van Lipzig, N. P. (2014). LakeMIP Kivu: evaluating the representation of a large, deep tropical lake by a set of one-dimensional lake models. Tellus A: Dynamic Meteorology and Oceanography, 66(1), 21390. |
-
-
-
-
-
-
+Piccolroaz S, N.C. Healey, J.D. Lenters, S.G. Schladow, S.J. Hook, G.B. Sahoo, and M. Toffolon (2017), On the predictability of lake surface temperature using air temperature in a changing climate: A case study for Lake Tahoe (U.S.A.), Limnology and Oceanography, in press, doi:10.1002/lno.10626
