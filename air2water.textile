@@ -1,18 +1,16 @@
 
 |_\2. General Information|
-|{width:200px}. Acronym of the model | Simstrat|
-| Full name of the model|Simstrat |
-| Type of the model | Hydrodynamic|
-| Supported platforms  | Windows, Mac, Linux|
-| Programming Language  | Fortran  |
-| Still maintained | Yes, by: EAWAG |
-| Most recent version  |Version 1.6 (2017). Work on Version 2.0 |
+|{width:200px}. Acronym of the model | air2water|
+| Full name of the model|air2water|
+| Supported platforms  | Windows, Linux|
+| Programming Language  | Written in Fortran but executable provided |
+| Still maintained | Yes, by: Sebastian Pic|
+| Most recent version  |Version 2.0.0 |
 |_\2. Model structure  |
-|\2. Needs compilation, Executables are available |
-|\2. 1D  |
-|\2. Other: k-Epsilon|
+|\2. Executables are available |
+|\2. 0D  |
 |_\2. Model description |
-| Model objective| Simulating 1D hydrodynamics in lakes |
+| Model objective| A model to predict lake surface temperature using air temperature |
 | Specific application | - Simulating seasonal trends in water temperatures and stratification in deep lakes (Perroud et al., 2009; Raman Vinna et al., 2018)
 - Seasonal stratification in shallow lakes (Stepanenko et al., 2013)
 - Assessing climate change scenarios (Schwefel et al., 2016 ; Perroud & Goyette, 2010) |
