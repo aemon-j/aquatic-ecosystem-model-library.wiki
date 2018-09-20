@@ -1,7 +1,7 @@
 "Home":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki
 "FAQ":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FAQ
 "How can I participate?":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/How-can-I-participate%3F
-"Models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
+"Overview of models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
 * AED2
 * "air2water":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/air2water
 * CAEDYM
