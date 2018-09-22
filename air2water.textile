@@ -4,7 +4,7 @@
 | Full name of the model|air2water|
 | Supported platforms  | Windows, Linux|
 | Programming Language  | Written in Fortran but executable provided |
-| Still maintained | Yes, by: Sebastian Piccolroaz|
+| Still maintained | Yes, by: Sebastiano Piccolroaz|
 | Most recent version  |Version 2.0.0 |
 |_\2. Model structure  |
 |\2. Executables are available |
