@@ -1,3 +1,5 @@
+Because we know that it's a lot of work, we are thankful to everybody contributing to this model library.
+
 Jorrit Mesman, University of Geneva, Switzerland
 Marieke Frassl, Griffith University, Australia
 Fenjuan Hu, Aarhus University, Denmark
