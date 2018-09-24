@@ -2,4 +2,6 @@ Welcome to the Aquatic Ecosystem Model Library!
 
 This is a wiki created by the AEMON-J network for developing/documenting the existing aquatic ecosystem models. Our intention is to create an interactive platform to help new modellers to choose the models that suit their needs, and to attract more advanced modeller to input their modelling knowledge. 
 
+For navigation, take a look at the side bar on the right margin of this page.
+
 For more information about AEMON-J please visit "the google forum":https://groups.google.com/d/forum/aemonjunior and get involved, or the "website":https://sites.google.com/site/aquaticmodelling/ for recent news.
