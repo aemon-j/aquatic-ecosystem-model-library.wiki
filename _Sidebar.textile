@@ -11,6 +11,7 @@
 * PCLake
 * SALMO
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
+"List of contributors":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/_new
 
 
 
