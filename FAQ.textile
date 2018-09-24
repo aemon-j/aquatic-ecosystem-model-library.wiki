@@ -1,8 +1,7 @@
 This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. Please also take a look at the already uploaded model entry forms. 
 
 |_\2. Explanations and comments to the model entries|
-|What if I don't know the answer to a question?| You can leave a question open if you don't know the answer and we will help you| 
-
+|What if I don't know the answer to a question?| You can leave a question open if you don't know the answer and we will help you|
 |How do the model types differ from each other? |*Hydrodynamic*: Simulation of water motions
 *Ecosystem*: Simulation of ecological processes (incl. water quality, trophic interactions)
 *Subpart*: Focus is on a certain part of the system, e.g. trophic level, specific chemical process (e.g. bubble ebullition)|
