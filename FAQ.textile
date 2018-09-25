@@ -1,7 +1,7 @@
 This FAQ aims to provide basic explanations about the meaning of some model entries and to clarify scientific jargon. Please also take a look at the already uploaded model entry forms. 
 
 |_\2. Explanations and comments to the model entries|
-|What if I don't know the answer to a question?| You can leave a question open if you don't know the answer and we will help you; or you can contact us via aemonj.models@gmail.com|
+|What if I don't know the answer to a question?| You can leave a question open if you don't know the answer and we will help you; or you can contact us via mailto:aemonj.models@gmail.com|
 |My answer is not among the options, or there is important information that is not in the questions.| We welcome you to put additional information in the comment section at the end of the entry form|
 |How do the model types differ from each other? |*Hydrodynamic*: Simulation of water motions
 *Ecosystem*: Simulation of ecological processes (incl. water quality, trophic interactions)
