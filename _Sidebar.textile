@@ -9,6 +9,7 @@
 * "FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake
 * FLake
 * GLM
+* MONERIS
 * PCLake
 * SALMO
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
