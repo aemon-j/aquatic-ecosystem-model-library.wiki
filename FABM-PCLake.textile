@@ -9,7 +9,7 @@
 | Most recent version  |  "FABM-PCLake gitlab":https://gitlab.com/FABM-PCLake/pclake|
 |_\2. Model structure  |
 |\2. Needs compilation (Linux, MacOSX), Executables are available (for Windows) |
-|\2. Eulerian|
+|\2. Fixed grid (Eulerian)|
 |_\2. Model description |
 | Model objective| Simulated complicated ecosystem model under multiple water domains(0D, 1D, 2D and 3D) |
 | Specific application | Not available yet, but several manuscript on the way|
