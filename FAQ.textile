@@ -10,6 +10,7 @@ This FAQ aims to provide basic explanations about the meaning of some model entr
 |\2. !https://raw.githubusercontent.com/aemon-j/aquatic-ecosystem-model-library/master/model-dimensions.png!|
 |{width:200px}. How are the widths of each layer formulated?| *Flexible grid*: Model layers act as 'control volumes' and can modify their thickness (a.k.a. Lagrangian structure)
 *Fixed grid*: Thickness of each model layer is fixed (a.k.a. Eulerian structure)|
+| What is a catchment model? |With catchment model is meant that the model exists of multiple horizontal cells that model the catchment, and therefore extend outside of a lake, reservoir or sea|
 | What are the types of input variables? |*Obligatory*: State variables that are crucial to run the model
 *Optional*: State variables that can be added to reduce model assumptions|
 | What are these different file formats? |*"ASCII":https://en.wikipedia.org/wiki/ASCII*: Standard code for electronic communcation, easily readable with a text editor 
