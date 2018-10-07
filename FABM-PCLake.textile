@@ -2,7 +2,7 @@
 |_\2. General Information|
 |{width:200px}. Acronym of the model | FABM-PCLake|
 | Full name of the model|FABM-PCLake|
-| Type of the model | Whole Ecosystem|
+| Model components | Chemistry and Biology|
 | Supported platforms  | Windows, Mac, Linux|
 | Programming Language  | |
 | Still maintained | Yes, by: Aarhus University|
