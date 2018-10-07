@@ -2,6 +2,7 @@
 |_\2. General Information|
 |{width:200px}. Acronym of the model | air2water|
 | Full name of the model|air2water|
+| Model components  | Hydrodynamics (water temperature only)|
 | Supported platforms  | Windows, Linux|
 | Programming Language  | Written in Fortran but executable provided |
 | Still maintained | Yes, by: Sebastiano Piccolroaz|
