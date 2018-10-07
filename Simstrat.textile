@@ -8,7 +8,7 @@
 | Still maintained | Yes, by: EAWAG |
 | Most recent version  |Version 1.6 (2017). Work on Version 2.0 |
 |_\2. Model structure  |
-|\2. Needs compilation, Executables are available |
+|\2. Needs compilation |
 |\2. 1D  |
 |\2. Other: Fixed grid (Eulerian)|
 |_\2. Model description |
