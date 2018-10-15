@@ -7,5 +7,4 @@ Jorrit Mesman, University of Geneva, Switzerland
 Marieke Frassl, Griffith University, Australia
 Fenjuan Hu, Aarhus University, Denmark
 Annette Janssen, Wageningen University, Netherlands
-Sven Teurlincx, Netherlands Institute of Ecology, Netherlands
 Robert Ladwig, Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Germany
