@@ -118,7 +118,7 @@ Requirements:
 ° MONERIS Import tool (ArcGIS Desktop 9.3 Service Pack 1 whit .Net Support; ArcGIS 9.3.1 (also supported), Spatial Analyst extension)
 ° Hardware (3 GB RAM memory (4 GB or more is recommended; about 100 MB free hard disk (without data); display resolution of 1024 x 768)
 - For more information about preferred Hardware / Software Requirements see the manual.  |
-|\2. - Moneris is modular, the standard installation comes with modules for nitrogen, phosphorus, new agents (other substances, not yet considered by the model)  hydrology, montly calculations, retention as Windows DLL files, new or updated modules can be copied to a system folder and are automatically recognized
+|Useful tricks and hints| - Moneris is modular, the standard installation comes with modules for nitrogen, phosphorus, new agents (other substances, not yet considered by the model)  hydrology, montly calculations, retention as Windows DLL files, new or updated modules can be copied to a system folder and are automatically recognized
 - Moneris does currently not explicitly consider biological processes|
 |\2. "MONERIS-homepage":http://www.moneris.igb-berlin.de/index.php/homepage.html
 Recent developer: Dr. Markus Venohr (m.venohr@igb-berlin.de)|
