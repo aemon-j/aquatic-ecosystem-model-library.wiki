@@ -96,7 +96,7 @@ retention |
 | Management Support | Danube, Europe (MARS), Mongolia (Khara basin, MoMo), Nahe / Stever (RESI, OSCAR), Havel (Nitrolimit), AQUATAG, AGRUM, German coastline (RADOST), FGG Elbe, São Francisco (Innovate)|
 | Countries in which the model has been applied | specifically Germany, European countries, China, Mongolia, Brazil, Canada|
 | Which institutes have applied the model | - Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin / Germany (by Behrendt and Venohr)
-- "Technical University Vienna / Austria (by Zessner)"https://iwr.tuwien.ac.at/wasser/forschung/arbeits-und-forschungsschwerpunkte/wasserguete-und-flussgebietsmanagement/
+- "Technical University Vienna / Austria (by Zessner)":https://iwr.tuwien.ac.at/wasser/forschung/arbeits-und-forschungsschwerpunkte/wasserguete-und-flussgebietsmanagement/
 - "University of Aegean, Mytilene / Greece (by Tzoraki)":https://link.springer.com/article/10.1007/s11269-014-0646-7|
 |_\2. Accessibility |
 |\2. Open-to-Use, GUI|
