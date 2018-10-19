@@ -32,107 +32,106 @@ c) validation of model results against observed nutrient loads |
 MONERIS is a very flexible system, and is therefore most suitable to cover these demands, and to support analysis at a variety of scales.
 Nutrient emissions of point and diffuse sources into surface waters are evaluated in the model. Point data (e.g. waste water treatment plants), areal information (e.g. soil data), and administrative information (like statistical data for districts), are integrated. The application of geographic information systems (GIS) is essential. Modelling scenarios allows calculation of the efficiency of management measures for reaching prescribed water quality standards (such as target concentrations of surface water quality). The MONERIS approach provides an assignment of the measures applied to the analytical units.
 In the model, suitable measures are pre-defined which can be selected by the user, either as single or combined measures. The measures can be based on analytical units or cover larger areas. Therewith, the resulting effect of measures on loads in the catchment can be tested. By integrating numerous of possible components into the system, complex analysis of effects of measures can be obtained in a short time. |
-| Link to website/manual | "Webpage": http://www.moneris.igb-berlin.de/index.php/homepage.html
-"Manual (Version 2.0):http://www.moneris.igb-berlin.de/tl_files/data_moneris/data_publikationen/Moneris%20Handbuch/Handbuch_englisch12_03.2010.pdf
+| Link to website/manual | "Webpage":http://www.moneris.igb-berlin.de/index.php/homepage.html
+"Manual (Version 2.0)":http://www.moneris.igb-berlin.de/tl_files/data_moneris/data_publikationen/Moneris%20Handbuch/Handbuch_englisch12_03.2010.pdf
 "Research paper onf methods and background":https://onlinelibrary.wiley.com/doi/abs/10.1002/iroh.201111331|
 |_\2. Model characteristics |
 | Input variables | *Obligatory*: - Spatial input data:
-􀂾 river network
-􀂾 catchment boundaries
-􀂾 digital elevation model
-􀂾 land-use
-􀂾 Physico-chemical soil parameters (e.g. soil type, soil loss maps)
-􀂾 precipitation + evaporation
-􀂾 hydrogeological map
-􀂾 hydrometeorology
-􀂾 atmospheric deposition
-􀂾 administrative areas
-􀂾 population data (e.g. amount, density)
-􀂾 location of tile drainages
+-- river network
+-- catchment boundaries
+-- digital elevation model
+-- land-use
+-- Physico-chemical soil parameters (e.g. soil type, soil loss maps)
+-- precipitation + evaporation
+-- hydrogeological map
+-- hydrometeorology
+-- atmospheric deposition
+-- administrative areas
+-- population data (e.g. amount, density)
+-- location of tile drainages
 - for calculating point source emissions:
-􀂾 inhabitant equivalent connected to WWTP
-􀂾 volume of wastewater discharge (m³/a)
-􀂾 effluent concentrations discharged into receiving waters (t/a)
+-- inhabitant equivalent connected to WWTP
+-- volume of wastewater discharge (m³/a)
+-- effluent concentrations discharged into receiving waters (t/a
 - water quality data of surface waters:
-􀂾 Ammonia (NH4-N)
-􀂾 Nitrite (NO2-N)
-􀂾 Nitrate (NO3-N)
-􀂾 Total Nitrogen (TN)
-􀂾 Phosphates (PO4-P)
-􀂾 Total Phosphorus (TP)
+-- Ammonia (NH4-N)
+-- Nitrite (NO2-N)
+-- Nitrate (NO3-N)
+-- Total Nitrogen (TN)
+-- Phosphates (PO4-P)
+-- Total Phosphorus (TP)
 - Administrative-statistical data:
-􀂾 Inventory of waste water treatment plants
-􀂾 Length of sewer system network
-􀂾 population connected to wastewater treatment plants (WWTP) and sewers
-􀂾 population connected to sewers only
-􀂾 population without connection to sewers
-􀂾 Share of tile drainages
-􀂾 Nitrogen surplus of the soil nutrient balance
-􀂾 Phosphorus accumulation in the soil
+-- Inventory of waste water treatment plants
+-- Length of sewer system network
+-- population connected to wastewater treatment plants (WWTP) and sewers
+-- population connected to sewers only
+-- population without connection to sewers
+-- Share of tile drainages
+-- Nitrogen surplus of the soil nutrient balance
+-- Phosphorus accumulation in the soil
 - Monitoring data 
-􀂾 Data from water quality measuring points
-􀂾 Data from water discharge measuring points
-*Optional*: - Stream inflow discharge, temperature and salinity and outflow discharge |
-| Input file format  | ASCII|
-|Output variables  | User-choice:
-Water temperature at user-defined depths
-Water velocity
-Salinity
-Turbulence
-Seiching
-Brunt-Väisälä frequency|
-| Output file format | ASCII |
-| Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled with biogeochemical modules using FABM.|
-|Model structure/mathematical framework | K-epsilon, which solves 2 transport equations (PDEs)|
-| Temporal resolution | Default setting is 10 minutes. Model become unstable for Lake Geneva below 1 minute.|
-| Minimal spatial resolution | (Vertical) 1m and 0.75m have been tested & acknowledged for Lake Geneva.|
-| Variables needing calibration | - 2 seiching parameters
-- Surface drag coefficient|
+-- Data from water quality measuring points
+-- Data from water discharge measuring points|
+| Input file format  | Access, PostgreSQL|
+|Output variables  | - loads and concentrations of nitrogen and phosphorus 
+- runoff components (e.g. baseflow, interflow,..)
+- path specific emissions
+- source specific emissions
+- landuse specific emissions
+- area specific emissions|
+| Output file format | .csv, Access / .txt|
+| Biogeochemical model components | - Nitrogen: TN, DON, DIN
+- Phosphorus: TP, DP|
+|Model structure/mathematical framework | semiempirical / process oriented|
+| Temporal resolution | monthly, annualy, long-term (mean)|
+| Minimal spatial resolution |theoretical: 1 km²; validated:  ~ 25 km²|
+| Variables needing calibration | discharge / runoff 
+retention |
 |\2. Has successfully been used in |
-| Climate Change Scenario | Perroud & Goyette (2010) Schwefel et al. (2016) |
-| Shallow Lake/Reservoir | Stepanenko et al. (2013)|
-| Deep lake/Reservoir| Perroud et al. (2009)|
-| Countries in which the model has been applied | Switzerland (e.g. Schwefel et al., 2016), Germany (Stepanenko et al., 2013), Rwanda/Congo (Thiery et al., 2014), Macedonia (Matzinger et al., 2007), USA (Wisconsin and Lake Michigan) (Stepanenko et al., 2010), Finland (Stepanenko et al., 2014), Israel (Schmid et al., 2017)|
-| Which institutes have applied the model | University of Geneva, Eawag, EPFL Lausanne|
-| Has coding for| Ice dynamics, Internal waves|
+| Climate Change Scenario | e.g. Europe (MARS), Danube, China (Guanting), FGG Elbe, Havel catchment (BAUM), São Francisco (Innovate), GLOWA-Elbe|
+| Shallow Lake/Reservoir | Guanting (input to reservoir)|
+| Oligotrophic Water| Athabasca (Canada)|
+| Mesotrophic Water | various |
+| Eutrophic Water | various |
+| Management Support | Danube, Europe (MARS), Mongolia (Khara basin, MoMo), Nahe / Stever (RESI, OSCAR), Havel (Nitrolimit), AQUATAG, AGRUM, German coastline (RADOST), FGG Elbe, São Francisco (Innovate)|
+| Countries in which the model has been applied | specifically Germany, European countries, China, Mongolia, Brazil, Canada|
+| Which institutes have applied the model | - Institute of Freshwater Ecology and Inland Fisheries (IGB), Berlin / Germany (by Behrendt and Venohr)
+- "Technical University Vienna / Austria (by Zessner)"https://iwr.tuwien.ac.at/wasser/forschung/arbeits-und-forschungsschwerpunkte/wasserguete-und-flussgebietsmanagement/
+- "University of Aegean, Mytilene / Greece (by Tzoraki)":https://link.springer.com/article/10.1007/s11269-014-0646-7|
 |_\2. Accessibility |
-|\2. Open-Source|
-| Available tools for pre- and post-processing | PEST for calibration |
-| Support | There is a manual on Github |
-| Can be coupled to the following models| Through "FABM with AED":http://www.eawag.ch/en/department/surf/projects/simstrat/ or AQUASIM (Doan et al., 2015; Schmid et al., 2017). |
-| How can someone get access to this model| "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat |
+|\2. Open-to-Use, GUI|
+| Available tools for pre- and post-processing | no specific tools required, except from GIS |
+| Support | - "Manual (Version 2.0)":http://www.moneris.igb-berlin.de/tl_files/data_moneris/data_publikationen/Moneris%20Handbuch/Handbuch_englisch12_03.2010.pdf
+- Dr. Markus Venohr: m.venohr@igb-berlin.de|
+| Can be coupled to the following models| - QSIM
+- SWIM
+- GLOBWB
+- PhytoBasinRisk |
+| How can someone get access to this model| on request: m.venohr@igb-berlin.de |
 |_\2. Miscellaneous|
-| Comments | The ice module is finished and available, but not yet in the Github version and the paper is in publication. Contact: Marjorie Perroud, University of Geneva. |
-|_\2. *Form was updated: 2018-06-09* |
+| Comments | 
+Requirements:
+- Each application needs a careful consideration, if the expectations of the obtained simulation results are appropriate with regard to the available input data and the particular features of the simulated river system. 
+- The reliability of the model results depends on the quality of input data as well as the methodic approaches which were chosen to acquire and describe the relevant processes in the specific river system.
+- System requirements
+-- Software MONERIS 3.0 (System software: Microsoft Windows XP or Windows 7; Microsoft .NET Framework 2.0)
+-- MONERIS Import tool (ArcGIS Desktop 9.3 Service Pack 1 whit .Net Support; ArcGIS 9.3.1 (also supported), Spatial Analyst extension)
+-- Hardware (3 GB RAM memory (4 GB or more is recommended; about 100 MB free hard disk (without data); display resolution of 1024 x 768)
+- For more information about preferred Hardware / Software Requirements see the manual.  |
+|\2. - Moneris is modular, the standard installation comes with modules for nitrogen, phosphorus, new agents (other substances, not yet considered by the model)  hydrology, montly calculations, retention as Windows DLL files, new or updated modules can be copied to a system folder and are automatically recognized
+- Moneris does currently not explicitly consider biological processes|
+|\2. "MONERIS-homepage":http://www.moneris.igb-berlin.de/index.php/homepage.html
+Recent developer: Dr. Markus Venohr (m.venohr@igb-berlin.de)
+|_\2. *Form was updated: 2018-09-28* |
 
 Reference list:
 
-Doan, P. T. K., Némery, J., Schmid, M., & Gratiot, N. (2015). Eutrophication of turbid tropical reservoirs: scenarios of evolution of the reservoir of Cointzio, Mexico. Ecological informatics, 29, 192-205.
+Selection of MONERIS-puplications:
+- Malago, Anna; Venohr, Markus; Gericke, Andreas; Vigiak, Olga; Bouraoui, Faycal; Grizzetti, Bruna (2015) Modelling nutrient pollution in the Danube River Basin: a comparative study of SWAT, MONERIS and GREEN models. JRC technical reports.
 
-Goudsmit, G. H., Burchard, H., Peeters, F., & Wüest, A. (2002). Application of k‐ϵ turbulence models to enclosed basins: The role of internal seiches. Journal of Geophysical Research: Oceans, 107(C12).
+- Hirt, Ulrike; Mahnkopf, Judith; Gadegast, Mathias; Czudowski, Lukas; Mischke, Ute; Heidecke, Claudia; Schernewski, Gerald; Venohr, Markus (2014) Reference conditions for rivers of the German Baltic Sea catchment: reconstructing nutrient regimes using the model MONERIS. Regional Environmental Change. 
 
-Matzinger, A., Schmid, M., Veljanoska-Sarafiloska, E., Patceva, S., Guseska, D., Wagner, B., ... & Wüest, A. (2007). Eutrophication of ancient Lake Ohrid: Global warming amplifies detrimental effects of increased nutrient inputs. Limnology and Oceanography, 52(1), 338-353.
+- Venohr, Markus; Hirt, Ulrike; Hofmann, Jürgen; Opitz, Dieter; Gericke, Andreas; Wetzig, Annett; Natho, Stephanie; Neumann, Franziska; Hürdler, Jens; Matranga, Marisa; Mahnkopf, Judith; Gadegast, Mathias; Behrendt, Horst (2011) Modelling of Nutrient Emissions in River Systems – MONERIS – Methods and Background. Internat. Rev. Hydrobiol.
 
-Perroud, M., Goyette, S., Martynov, A., Beniston, M., & Anneville, O. (2009). Simulation of multiannual thermal profiles in deep Lake Geneva: A comparison of one‐dimensional lake models. Limnology and Oceanography, 54(5), 1574-1594.
-
-Perroud, M., & Goyette, S. (2010). Impacts of warmer climate on Lake Geneva water-temperature profiles. Boreal environment research, 15, 255-278.
-
-Råman Vinnå, L., Wüest, A., Zappa, M., Fink, G., & Bouffard, D. (2018). Tributaries affect the thermal response of lakes to climate change. Hydrology and Earth System Sciences, 22(1), 31.
-
-Schmid, M., Ostrovsky, I., & McGinnis, D. F. (2017). Role of gas ebullition in the methane budget of a deep subtropical lake: what can we learn from process‐based modeling?. Limnology and Oceanography, 62(6), 2674-2698.
-
-Schwefel, R., Gaudard, A., Wüest, A., & Bouffard, D. (2016). Effects of climate change on deep‐water oxygen and winter mixing in a deep lake (Lake Geneva)–Comparing observational findings and modeling. Water Resources Research.
-
-Stepanenko, V. M., Goyette, S., Martynov, A., Perroud, M., Fang, X., & Mironov, D. (2010). First steps of a Lake Model intercomparison project: LakeMIP. Boreal environment research, 15, 191-202.
-
-Stepanenko, V. M., Martynov, A., Jöhnk, K. D., Subin, Z. M., Perroud, M., Fang, X., . . . Goyette, S. (2013). A one-dimensional model intercomparison study of thermal regime of a shallow, turbid midlatitude lake. Geoscientific Model Development, 6(4), 1337-1352. doi:10.5194/gmd-6-1337-2013
-
-Stepanenko, V., Jöhnk, K. D., Machulskaya, E., Perroud, M., Subin, Z., Nordbo, A., ... & Mironov, D. (2014). Simulation of surface energy fluxes and stratification of a small boreal lake by a set of one-dimensional models. Tellus A: Dynamic Meteorology and Oceanography, 66(1), 21389.
-
-Thiery, W. I. M., Stepanenko, V. M., Fang, X., Jöhnk, K. D., Li, Z., Martynov, A., ... & Van Lipzig, N. P. (2014). LakeMIP Kivu: evaluating the representation of a large, deep tropical lake by a set of one-dimensional lake models. Tellus A: Dynamic Meteorology and Oceanography, 66(1), 21390. |
-
-
-
-
-
-
+- for more publications see:
+http://www.moneris.igb-berlin.de/index.php/publications.html
