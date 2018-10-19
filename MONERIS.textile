@@ -37,41 +37,41 @@ In the model, suitable measures are pre-defined which can be selected by the use
 "Research paper onf methods and background":https://onlinelibrary.wiley.com/doi/abs/10.1002/iroh.201111331|
 |_\2. Model characteristics |
 | Input variables | *Obligatory*: - Spatial input data:
--- river network
--- catchment boundaries
--- digital elevation model
--- land-use
--- Physico-chemical soil parameters (e.g. soil type, soil loss maps)
--- precipitation + evaporation
--- hydrogeological map
--- hydrometeorology
--- atmospheric deposition
--- administrative areas
--- population data (e.g. amount, density)
--- location of tile drainages
+° river network
+° catchment boundaries
+° digital elevation model
+° land-use
+° Physico-chemical soil parameters (e.g. soil type, soil loss maps)
+° precipitation + evaporation
+° hydrogeological map
+° hydrometeorology
+° atmospheric deposition
+° administrative areas
+° population data (e.g. amount, density)
+° location of tile drainages
 - for calculating point source emissions:
--- inhabitant equivalent connected to WWTP
--- volume of wastewater discharge (m³/a)
--- effluent concentrations discharged into receiving waters (t/a
+° inhabitant equivalent connected to WWTP
+° volume of wastewater discharge (m³/a)
+° effluent concentrations discharged into receiving waters (t/a
 - water quality data of surface waters:
--- Ammonia (NH4-N)
--- Nitrite (NO2-N)
--- Nitrate (NO3-N)
--- Total Nitrogen (TN)
--- Phosphates (PO4-P)
--- Total Phosphorus (TP)
+° Ammonia (NH4-N)
+° Nitrite (NO2-N)
+° Nitrate (NO3-N)
+° Total Nitrogen (TN)
+° Phosphates (PO4-P)
+° Total Phosphorus (TP)
 - Administrative-statistical data:
--- Inventory of waste water treatment plants
--- Length of sewer system network
--- population connected to wastewater treatment plants (WWTP) and sewers
--- population connected to sewers only
--- population without connection to sewers
--- Share of tile drainages
--- Nitrogen surplus of the soil nutrient balance
--- Phosphorus accumulation in the soil
+° Inventory of waste water treatment plants
+° Length of sewer system network
+° population connected to wastewater treatment plants (WWTP) and sewers
+° population connected to sewers only
+° population without connection to sewers
+° Share of tile drainages
+° Nitrogen surplus of the soil nutrient balance
+° Phosphorus accumulation in the soil
 - Monitoring data 
--- Data from water quality measuring points
--- Data from water discharge measuring points|
+° Data from water quality measuring points
+° Data from water discharge measuring points|
 | Input file format  | Access, PostgreSQL|
 |Output variables  | - loads and concentrations of nitrogen and phosphorus 
 - runoff components (e.g. baseflow, interflow,..)
@@ -114,9 +114,9 @@ Requirements:
 - Each application needs a careful consideration, if the expectations of the obtained simulation results are appropriate with regard to the available input data and the particular features of the simulated river system. 
 - The reliability of the model results depends on the quality of input data as well as the methodic approaches which were chosen to acquire and describe the relevant processes in the specific river system.
 - System requirements
--- Software MONERIS 3.0 (System software: Microsoft Windows XP or Windows 7; Microsoft .NET Framework 2.0)
--- MONERIS Import tool (ArcGIS Desktop 9.3 Service Pack 1 whit .Net Support; ArcGIS 9.3.1 (also supported), Spatial Analyst extension)
--- Hardware (3 GB RAM memory (4 GB or more is recommended; about 100 MB free hard disk (without data); display resolution of 1024 x 768)
+° Software MONERIS 3.0 (System software: Microsoft Windows XP or Windows 7; Microsoft .NET Framework 2.0)
+° MONERIS Import tool (ArcGIS Desktop 9.3 Service Pack 1 whit .Net Support; ArcGIS 9.3.1 (also supported), Spatial Analyst extension)
+° Hardware (3 GB RAM memory (4 GB or more is recommended; about 100 MB free hard disk (without data); display resolution of 1024 x 768)
 - For more information about preferred Hardware / Software Requirements see the manual.  |
 |\2. - Moneris is modular, the standard installation comes with modules for nitrogen, phosphorus, new agents (other substances, not yet considered by the model)  hydrology, montly calculations, retention as Windows DLL files, new or updated modules can be copied to a system folder and are automatically recognized
 - Moneris does currently not explicitly consider biological processes|
