@@ -4,5 +4,6 @@
 | Hydrodynamics (water temperature only) | "air2water":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/air2water|
 | Hydrodynamics |"Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat|
 | Chemistry & Biology |"FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake|
+| Catchment | "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS |
 
 
