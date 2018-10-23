@@ -12,7 +12,9 @@
 |\2. 2D (horizontal)  |
 |\2. Other: Fixed grid (Eulerian)|
 |_\2. Model description |
-| Model objective| - modelling temporal and spatial variability of nutrient emissions and loads in rivers systems,  - quantification of pathway and sources of nutrients,  - impacts of river basin management and global change  |
+| Model objective| - modelling temporal and spatial variability of nutrient emissions and loads in rivers systems
+- quantification of pathway and sources of nutrients
+- impacts of river basin management and global change  |
 | Specific application | - nutrient emissions and management, e.g. at the river Danube 
 - modelling at regional (e.g. German model regions in the RESI-project) and continental (e.g. European catchments in the MARS-project)
 - Impact analysis and management options
