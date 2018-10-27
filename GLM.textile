@@ -71,34 +71,18 @@ Matlab scripts (https://github.com/AquaticEcoDynamics/GLMm) |
 
 
 | Can be coupled to the following models| AED
-
 all models that couple via FABM |
 | How can someone get access to this model| http://aed.see.uwa.edu.au/research/models/GLM/overview.html
-
 https://github.com/AquaticEcoDynamics/GLM |
 |_\2. Miscellaneous|
 | Comments | GLM is a community-supported open source model. There are many different source for help. If you have problems with running the model, you can check the vast information on the developer website, or you can search the user forum. It is very likely that your problem has been discussed already. If not, don't be shy and post a question. The GLM user community is very active and helpful. Also check the links listed in this model entry.
-| Links | Developer's website:
-http://aed.see.uwa.edu.au/research/models/GLM/overview.html
-
-Website with the source code and manual:
-https://github.com/AquaticEcoDynamics/GLM
-
-User forum:
-https://groups.google.com/forum/#!categories/aquaticmodelling/glm
-
-Short guide on how to use the model:
-http://eprints.dkit.ie/534/1/NETLAKE%20Toolbox%2003%20GLM.pdf
-
-R-package to run the model ("glmtools"):
-https://github.com/USGS-R/glmtools
-
-Teaching module:
-https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html
-
-Distributed computing support:
-https://github.com/GRAPLE/GRAPLEr/wiki|
-
+| Links | "Developer's website":http://aed.see.uwa.edu.au/research/models/GLM/overview.html
+"Website with the source code and manual":https://github.com/AquaticEcoDynamics/GLM
+"User forum":https://groups.google.com/forum/#!categories/aquaticmodelling/glm
+"Short guide on how to use the model":http://eprints.dkit.ie/534/1/NETLAKE%20Toolbox%2003%20GLM.pdf
+"R-package to run the model ("glmtools")":https://github.com/USGS-R/glmtools
+"Teaching module":https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html
+"Distributed computing support":https://github.com/GRAPLE/GRAPLEr/wiki|
 
 GLM is a one-dimensional model, so that it has its limitations in applicability. |
 |_\2. *Form was updated: 2018-10-22* |
