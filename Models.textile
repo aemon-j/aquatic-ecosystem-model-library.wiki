@@ -2,6 +2,7 @@
 |_\2. Here is an overview of all models currently described and analyzed:|
 |{width:500px}. Model components | Model|
 | Hydrodynamics (water temperature only) | "air2water":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/air2water|
+| Hydrodynamics |"GLM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GLM|
 | Hydrodynamics |"Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat|
 | Chemistry & Biology |"FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake|
 | Catchment | "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS |
