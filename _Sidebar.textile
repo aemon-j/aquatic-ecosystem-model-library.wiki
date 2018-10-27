@@ -8,7 +8,7 @@
 * CAEDYM
 * "FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake
 * FLake
-* GLM
+* "GLM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GLM
 * "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS
 * PCLake
 * SALMO
