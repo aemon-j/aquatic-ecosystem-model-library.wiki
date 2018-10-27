@@ -61,20 +61,14 @@ GLM can be coupled with the biogeochemical model AED. |
 |\2. Open-Source, Prompt based, Test cases available|
 | Available tools for pre- and post-processing | R-package (glmtools)
 Matlab scripts (https://github.com/AquaticEcoDynamics/GLMm) |
-| Support | Developers website, where you can find the manual and get a very good model overview: http://aed.see.uwa.edu.au/research/models/GLM/overview.html
-http://aed.see.uwa.edu.au/research/models/GLM/getting_started.html
+| Support | "Developers website, where you can find the manual and get a very good model overview":http://aed.see.uwa.edu.au/research/models/GLM/overview.html
+"Getting started":http://aed.see.uwa.edu.au/research/models/GLM/getting_started.html
 
-Website with the source code and manual:
-https://github.com/AquaticEcoDynamics/GLM
-
-User forum:
-https://groups.google.com/forum/#!categories/aquaticmodelling/glm
-
-Short guide on how to use the model:
-http://eprints.dkit.ie/534/1/NETLAKE%20Toolbox%2003%20GLM.pdf
-
-Teaching module:
-https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html |
+"Website with the source code and manual":https://github.com/AquaticEcoDynamics/GLM
+"User forum":https://groups.google.com/forum/#!categories/aquaticmodelling/glm
+"Short guide on how to use the model":http://eprints.dkit.ie/534/1/NETLAKE%20Toolbox%2003%20GLM.pdf
+"Teaching module":https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html
+|
 | Can be coupled to the following models| AED
 
 all models that couple via FABM |
