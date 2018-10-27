@@ -59,8 +59,8 @@ GLM can be coupled with the biogeochemical model AED. |
 | Has coding for| Ice dynamics|
 |_\2. Accessibility |
 |\2. Open-Source|
-|\2. Prompt based|
-|\2. Test cases available|
+|Prompt based|
+|Test cases available|
 | Available tools for pre- and post-processing | R-package (glmtools)
 Matlab scripts (https://github.com/AquaticEcoDynamics/GLMm) |
 | Support | Developers website, where you can find the manual and get a very good model overview: http://aed.see.uwa.edu.au/research/models/GLM/overview.html
