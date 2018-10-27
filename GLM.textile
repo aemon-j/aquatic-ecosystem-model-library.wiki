@@ -67,9 +67,6 @@ Matlab scripts (https://github.com/AquaticEcoDynamics/GLMm) |
 "User forum":https://groups.google.com/forum/#!categories/aquaticmodelling/glm
 "Short guide on how to use the model":http://eprints.dkit.ie/534/1/NETLAKE%20Toolbox%2003%20GLM.pdf
 "Teaching module":https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html|
-
-
-
 | Can be coupled to the following models| AED
 all models that couple via FABM |
 | How can someone get access to this model| http://aed.see.uwa.edu.au/research/models/GLM/overview.html
