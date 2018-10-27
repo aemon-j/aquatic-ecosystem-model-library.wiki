@@ -81,7 +81,7 @@ https://github.com/AquaticEcoDynamics/GLM |
 "Teaching module":https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html
 "Distributed computing support":https://github.com/GRAPLE/GRAPLEr/wiki
 
-GLM is a one-dimensional model, so that it has its limitations in applicability. |
+GLM is a one-dimensional model, so that it has its limitations in applicability.|
 |_\2. *Form was updated: 2018-10-22* |
 
 Reference list:
