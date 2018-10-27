@@ -119,7 +119,6 @@ Subratie, Kensworth C., et al. "GRAPLEr: A distributed collaborative environment
 Weber, M., et al. "Optimizing withdrawal from drinking water reservoirs to reduce downstream temperature pollution and reservoir hypoxia." Journal of environmental management 197 (2017): 96-105.
 
 Yao, H., et al. "Comparing ice and temperature simulations by four dynamic lake models in Harp Lake: past performance and future predictions." Hydrological processes 28.16 (2014): 4587-4601.
-|
 
 
 
