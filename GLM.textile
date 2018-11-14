@@ -28,7 +28,7 @@
 8.Optional: Use your model set-up to run scenarios. |
 |\2. GLM is a one-dimensional open source hydrodynamic model. It simulates temperature stratification in lakes. GLM has a broad community behind it. Thus, it is relatively easy to find support. There are R packages available to run the model and teaching modules have been developed that explain the model application. By now, GLM has been applied to many lakes and reservoirs around the world.
 GLM can be coupled with the biogeochemical model AED. |
-| Link to website/manual | http://aed.see.uwa.edu.au/research/models/GLM/overview.html |
+| Link to website/manual | "Website":http://aed.see.uwa.edu.au/research/models/GLM/overview.html |
 |_\2. Model characteristics |
 | Input variables | *Obligatory*: - Bathymetry: depth [m] and area of the lake at that depth [m2]
 - Meteorological data: mean air  temperature (°C), mean wind speed (m/s), mean shortwave radiation (W/m²), mean longwave radiation (W/m²) or cloud cover (fraction coverage), mean relative  humidity (%), total rain fall (m/day); all in an hourly or daily resolution
@@ -69,8 +69,8 @@ Matlab scripts (https://github.com/AquaticEcoDynamics/GLMm) |
 "Teaching module":https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html|
 | Can be coupled to the following models| AED
 all models that couple via FABM |
-| How can someone get access to this model| http://aed.see.uwa.edu.au/research/models/GLM/overview.html
-https://github.com/AquaticEcoDynamics/GLM |
+| How can someone get access to this model| "Website":http://aed.see.uwa.edu.au/research/models/GLM/overview.html
+"Github":https://github.com/AquaticEcoDynamics/GLM |
 |_\2. Miscellaneous|
 | Comments | GLM is a community-supported open source model. There are many different source for help. If you have problems with running the model, you can check the vast information on the developer website, or you can search the user forum. It is very likely that your problem has been discussed already. If not, don't be shy and post a question. The GLM user community is very active and helpful. Also check the links listed in this model entry.|
 | Links | "Developer's website":http://aed.see.uwa.edu.au/research/models/GLM/overview.html
