@@ -60,7 +60,7 @@ GLM can be coupled with the biogeochemical model AED. |
 |_\2. Accessibility |
 |\2. Open-Source, Prompt based, Test cases available|
 | Available tools for pre- and post-processing | R-package (glmtools)
-Matlab scripts (https://github.com/AquaticEcoDynamics/GLMm) |
+"Matlab scripts":https://github.com/AquaticEcoDynamics/GLMm |
 | Support | "Developers website":http://aed.see.uwa.edu.au/research/models/GLM/overview.html , where you can find the manual and get a very good model overview
 "Getting started":http://aed.see.uwa.edu.au/research/models/GLM/getting_started.html
 "Website with the source code and manual":https://github.com/AquaticEcoDynamics/GLM
@@ -77,7 +77,8 @@ all models that couple via FABM |
 "Website with the source code and manual":https://github.com/AquaticEcoDynamics/GLM
 "User forum":https://groups.google.com/forum/#!categories/aquaticmodelling/glm
 "Short guide on how to use the model":http://eprints.dkit.ie/534/1/NETLAKE%20Toolbox%2003%20GLM.pdf
-"R-package to run the model (glmtools)":https://github.com/USGS-R/glmtools
+"R-package to work with the model (glmtools)":https://github.com/USGS-R/glmtools
+"R-package to run the model (GLMr)":https://github.com/GLEON/GLMr
 "Teaching module":https://serc.carleton.edu/eddie/enviro_data/activities/lake_modeling.html
 "Distributed computing support":https://github.com/GRAPLE/GRAPLEr/wiki
 GLM is a one-dimensional model, so that it has its limitations in applicability.|
