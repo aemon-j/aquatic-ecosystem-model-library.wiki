@@ -111,8 +111,7 @@ retention |
 - PhytoBasinRisk |
 | How can someone get access to this model| on request: m.venohr@igb-berlin.de |
 |_\2. Miscellaneous|
-| Comments | 
-Requirements:
+| Comments | Requirements:
 - Each application needs a careful consideration, if the expectations of the obtained simulation results are appropriate with regard to the available input data and the particular features of the simulated river system. 
 - The reliability of the model results depends on the quality of input data as well as the methodic approaches which were chosen to acquire and describe the relevant processes in the specific river system.
 - System requirements
