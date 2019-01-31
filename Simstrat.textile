@@ -24,8 +24,7 @@
 5. Find your results in the output files.
  
 If you run with the PEST calibration procedure, you also need to prepare a observation data to calibrate to.|
-|\2. Simstrat is a 1D hydrodynamic model, solving a k-epsilon turbulence scheme between predefined layers. It includes equations to account for internal seiches. For all formulas and included processes, see Goudsmit et al. (2002).
-The model can be coupled to biogeochemical models using FABM, which has been done so far with AED and AQUASIM. |
+|\2. Simstrat is a 1D hydrodynamic model, solving a k-epsilon turbulence scheme between predefined layers. It includes equations to account for internal seiches. For all formulas and included processes, see Goudsmit et al. (2002). |
 | Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
 Also Goudsmit et al. (2002) contains much information. |
 |_\2. Model characteristics |
@@ -46,7 +45,7 @@ Seiching
 Brunt-Väisälä frequency
 Heat fluxes|
 | Output file format | ASCII |
-| Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled with biogeochemical modules using FABM.|
+| Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled to AQUASIM and work is being done to couple it to FABM.|
 |Model structure/mathematical framework | K-epsilon, which solves 2 transport equations (PDEs)|
 | Temporal resolution | Default setting is 5 minutes|
 | Minimal spatial resolution | (Vertical) 0.25 m and 0.5 m have been tested & acknowledged|
