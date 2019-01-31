@@ -6,7 +6,7 @@
 | Supported platforms  | Windows, Mac, Linux|
 | Programming Language  | Fortran  |
 | Still maintained | Yes, by: EAWAG |
-| Most recent version  |Version 1.6 (2017). Work on Version 2.0 |
+| Most recent version  |Version 2.1 (2019)|
 |_\2. Model structure  |
 |\2. Needs compilation |
 |\2. 1D  |
@@ -16,8 +16,8 @@
 | Specific application | - Simulating seasonal trends in water temperatures and stratification in deep lakes (Perroud et al., 2009; Raman Vinna et al., 2018)
 - Seasonal stratification in shallow lakes (Stepanenko et al., 2013)
 - Assessing climate change scenarios (Schwefel et al., 2016 ; Perroud & Goyette, 2010) |
-| Background knowledge needed to run model |Compile FORTRAN code. However, the code also exists in .exe and can be run through a user interface in (an old version of) MATLAB. |
-| Basic procedures| 1. Prepare a meteorological forcing file, modify default parameters (if needed), and choose the temporal et spatial resolution.
+| Background knowledge needed to run model |None. Model can be downloaded and compiled according to instructions on the "EAWAG github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat, or downloaded as .exe file.|
+| Basic procedures| 1. Prepare a meteorological forcing file, modify default parameters (if needed), and choose the temporal and spatial resolution.
 2. Put the starting and constant values in the correct input files (bathymetry, starting temperature profile, time step, etc.)
 3. Edit or Upload input forcing files in correct format
 4. Compile the FORTRAN code
