@@ -28,7 +28,9 @@ If you run with the PEST calibration procedure, you also need to prepare a obser
 | Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
 Also Goudsmit et al. (2002) contains much information. |
 |_\2. Model characteristics |
-| Input variables | *Obligatory*: - Meteorological forcing: Options:1:Wind+Temp+SolRad, 2:Wind+Temp+SolRad+VapP, 3:Wind+Temp+SolRad+VapP+Cloud, 4:Wind+HeatFlux+SolRad)
+| Input variables | *Obligatory*: 
+- Meteorological forcing: Options
+1:Wind+Temp+SolRad, 2:Wind+Temp+SolRad+VapP, 3:Wind+Temp+SolRad+VapP+Cloud, 4:Wind+HeatFlux+SolRad)
 5:Wind+Temp+SolRad+VapP+Incoming_long_wave
 For wind, you need both u- and v-wind components.
 - 1D Bathymetry
