@@ -37,13 +37,14 @@ For wind, you need both u- and v-wind components.
 - Adsorption coefficient
 *Optional*: - Stream inflow discharge, temperature and salinity and outflow discharge |
 | Input file format  | ASCII|
-|Output variables  | User-choice:
+|Output variables  | User-choice, amongst others:
 Water temperature at user-defined depths
 Water velocity
 Salinity
 Turbulence
 Seiching
-Brunt-Väisälä frequency|
+Brunt-Väisälä frequency
+Heat fluxes|
 | Output file format | ASCII |
 | Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled with biogeochemical modules using FABM.|
 |Model structure/mathematical framework | K-epsilon, which solves 2 transport equations (PDEs)|
