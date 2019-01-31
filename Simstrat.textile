@@ -18,17 +18,20 @@
 - Assessing climate change scenarios (Schwefel et al., 2016 ; Perroud & Goyette, 2010) |
 | Background knowledge needed to run model |None. Model can be downloaded and compiled according to instructions on the "EAWAG github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat, or downloaded as .exe file.|
 | Basic procedures| 1. Prepare a meteorological forcing file, modify default parameters (if needed), and choose the temporal and spatial resolution.
-2. Put the starting and constant values in the correct input files (bathymetry, starting temperature profile, time step, etc.)
+2. Put the starting and constant values in the correct input files (bathymetry, starting temperature profile, time step, etc.).
 3. Edit or Upload input forcing files in correct format
-4. Compile the FORTRAN code
-5. Run the created .exe (or .out) file.
-6. Find your results in the output file |
+4. Run the .exe file.
+5. Find your results in the output files 
+
+If you run with the PEST calibration procedure, you also need to prepare a observation data to calibrate to.|
 |\2. Simstrat is a 1D hydrodynamic model, solving a k-epsilon turbulence scheme between predefined layers. It includes equations to account for internal seiches. For all formulas and included processes, see Goudsmit et al. (2002).
 The model can be coupled to biogeochemical models using FABM, which has been done so far with AED and AQUASIM. |
 | Link to website/manual | "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat
 Also Goudsmit et al. (2002) contains much information. |
 |_\2. Model characteristics |
-| Input variables | *Obligatory*: - Meteorological forcing (Wind speed (u and v), air temperature, solar radiation, vapour pressure, cloud cover) to calculate heat fluxes OR the heat fluxes themselves
+| Input variables | *Obligatory*: - Meteorological forcing: Options:1:Wind+Temp+SolRad, 2:Wind+Temp+SolRad+VapP, 3:Wind+Temp+SolRad+VapP+Cloud, 4:Wind+HeatFlux+SolRad)
+5:Wind+Temp+SolRad+VapP+Incoming_long_wave
+For wind, you need both u- and v-wind components.
 - 1D Bathymetry
 - Initial conditions: water velocity, water temperature, salinity.
 - Adsorption coefficient
@@ -44,10 +47,14 @@ Brunt-Väisälä frequency|
 | Output file format | ASCII |
 | Biogeochemical model components | None; Simstrat is a purely hydrodynamic model. But it can be coupled with biogeochemical modules using FABM.|
 |Model structure/mathematical framework | K-epsilon, which solves 2 transport equations (PDEs)|
-| Temporal resolution | Default setting is 10 minutes. Model become unstable for Lake Geneva below 1 minute.|
-| Minimal spatial resolution | (Vertical) 1m and 0.75m have been tested & acknowledged for Lake Geneva.|
-| Variables needing calibration | - 2 seiching parameters
-- Surface drag coefficient|
+| Temporal resolution | Default setting is 5 minutes|
+| Minimal spatial resolution | (Vertical) 0.25 m and 0.5 m have been tested & acknowledged|
+| Variables needing calibration | Optional, but potentially:
+- 2 seiching parameters
+- Surface drag coefficient
+- Wind forcing scaling factor
+- Incoming longwave radiation scaling factor
+- Ice/Snow albedo scaling factor|
 |\2. Has successfully been used in |
 | Climate Change Scenario | Perroud & Goyette (2010) Schwefel et al. (2016) |
 | Shallow Lake/Reservoir | Stepanenko et al. (2013)|
@@ -59,11 +66,11 @@ Brunt-Väisälä frequency|
 |\2. Open-Source|
 | Available tools for pre- and post-processing | PEST for calibration |
 | Support | There is a manual on Github |
-| Can be coupled to the following models| Through "FABM with AED":http://www.eawag.ch/en/department/surf/projects/simstrat/ or AQUASIM (Doan et al., 2015; Schmid et al., 2017). |
+| Can be coupled to the following models| Not implemented yet, but work coupling to "AED with FABM":http://www.eawag.ch/en/department/surf/projects/simstrat/ or AQUASIM (Doan et al., 2015; Schmid et al., 2017). |
 | How can someone get access to this model| "Simstrat Github":https://github.com/Eawag-AppliedSystemAnalysis/Simstrat |
 |_\2. Miscellaneous|
-| Comments | The ice module is finished and available, but not yet in the Github version and the paper is in publication. Contact: Marjorie Perroud, University of Geneva. |
-|_\2. *Form was updated: 2018-06-09* |
+| Comments | An ice module was added in version 2.0 |
+|_\2. *Form was updated: 2019-01-31* |
 
 Reference list:
 
