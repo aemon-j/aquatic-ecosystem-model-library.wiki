@@ -21,8 +21,7 @@
 2. Put the starting and constant values in the correct input files (bathymetry, starting temperature profile, time step, etc.).
 3. Edit or Upload input forcing files in correct format
 4. Run the .exe file.
-5. Find your results in the output files  |
-
+5. Find your results in the output files.
 If you run with the PEST calibration procedure, you also need to prepare a observation data to calibrate to.|
 |\2. Simstrat is a 1D hydrodynamic model, solving a k-epsilon turbulence scheme between predefined layers. It includes equations to account for internal seiches. For all formulas and included processes, see Goudsmit et al. (2002).
 The model can be coupled to biogeochemical models using FABM, which has been done so far with AED and AQUASIM. |
