@@ -1,6 +1,6 @@
 Because we know that it's a lot of work, we are thankful to everybody contributing to this model library:
-"RiSyM-Lab":http://www.moneris.igb-berlin.de/index.php/homepage.html (especially Andreas Gericke, Markus Venohr and Marcus Wildner)
-air2water entry: Iestyn Woolway
+- "RiSyM-Lab":http://www.moneris.igb-berlin.de/index.php/homepage.html (especially Andreas Gericke, Markus Venohr and Marcus Wildner)
+- air2water entry: Iestyn Woolway
 
 
 *Core group model library (AEMON-J)*
