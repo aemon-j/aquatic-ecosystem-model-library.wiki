@@ -6,6 +6,7 @@
 * "AED2":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/AED2
 * "air2water":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/air2water
 * CAEDYM
+* DYRESM
 * "FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake
 * FLake
 * "GLM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GLM
