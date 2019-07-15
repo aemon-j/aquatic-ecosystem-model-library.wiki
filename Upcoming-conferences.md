@@ -1,0 +1,1 @@
+July 31 - August 2, 2019 **AEMON-J Ireland Meeting**, hosted by the DkIT bandits (Tadhg, Harriet and Iestyn): lake physics, heat fluxes, biogeochmial modeling
