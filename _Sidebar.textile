@@ -2,7 +2,7 @@
 "FAQ":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FAQ
 "How can I participate?":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/How-can-I-participate%3F
 "List of contributors":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/List-of-contributors
-"Upcoming conferences":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/upcoming conferences
+"Upcoming conferences":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Upcoming-conferences-and-workshops
 "Overview of models":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Models
 * "AED2":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/AED2
 * "air2water":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/air2water
@@ -15,6 +15,5 @@
 * "PCLake/PCLake+":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/PCLake-&-PCLake
 * SALMO
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
-
 
 
