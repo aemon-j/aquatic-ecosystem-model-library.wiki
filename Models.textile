@@ -7,6 +7,6 @@
 | Hydrodynamics |"DYRESM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/DYRESM|
 | Chemistry & Biology |"FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake|
 | Chemistry & Biology |"AED2":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/AED2|
+| Chemistry & Biology |"PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/PCLake-&-PCLake
 | Catchment | "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS |
-
 
