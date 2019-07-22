@@ -21,7 +21,7 @@
 5)	the lake experiences seasonal ice cover.”
 (Couture & Tominaga 2016) |
 | Background knowledge needed to run model |Basic knowledge of MATLAB programming |
-| Basic procedures| *For one model time step*(24 h):*
+| Basic procedures| For one model time step*(24 h):
 1)	Calculate surface heat fluxes and wind stress, light attenuation, and phytoplankton growth and loss rates
 2)	Calculate profile of the diffusion coefficient K
 3)	Calculate the heat flux between water and sediment (taken as heat source/sink for each layer)
@@ -29,8 +29,8 @@
 5)	Update content of the sediment stores of chlorophyll a and particulate phosphorus
 A)	*If no ice:*
 i)	Check for (and possibly proceed) autumn/spring turnover
-B)	*If ice cover:*
-a)	*If Ta<Tf (freezing)*
+B)	If ice cover:
+a)	If Ta<Tf (freezing)
 i)	Calculate ice surface temperature (depending on snow cover, or ice thickness if snow is absent)
 ii)	Calculate snow ice formation in case of isostatic imbalance
 iii)	Calculate congelation ice growth by Stefan’s law
@@ -44,7 +44,7 @@ D)	Update snow density
 8)	Mix water layers with the available turbulent kinetic energy TKE (TKE=0 under ice cover)
 9)	Check for supercooled layers and turn them into (initial) ice
 10)	Save results to output matrices
-*(Return to Start)*
+(Return to Start)
 
 (Table 1, from Saloranta & Andersen 2004) |
 |\2. “MyLake (Multi-year simulation model for Lake thermo- and phytoplankton dynamics) is a one-dimensional process-based model code for simulation of daily 1) vertical distribution of lake water temperature and thus stratification, 2) evolution of seasonal lake ice and snow cover, and 3) phosphorus-phytoplankton dynamics. MyLake has a relatively simple and transparent model structure, it is easy to set up, and is suitable both for making predictions and scenarios, and to be used as an investigative tool. Short runtime allows application of comprehensive sensitivity and uncertainty analysis as well as simulation of a large number of lakes or over long periods (decades). MyLake aims to include only the most significant physical, chemical and biological processes in a well-balanced and robust way.”
