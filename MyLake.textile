@@ -21,7 +21,7 @@
 5) the lake experiences seasonal ice cover.”
 (Couture & Tominaga 2016) |
 | Background knowledge needed to run model |Basic knowledge of MATLAB programming |
-| Basic procedures| *For one model time step*(24 h):*
+| Basic procedures| *For one model time step(24 h):*
 1) Calculate surface heat fluxes and wind stress, light attenuation, and phytoplankton growth and loss rates
 2) Calculate profile of the diffusion coefficient K
 3) Calculate the heat flux between water and sediment (taken as heat source/sink for each layer)
