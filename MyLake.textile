@@ -46,16 +46,14 @@ D) Update snow density
 10) Save results to output matrices
 *(Return to Start)*
 (Table 1, from Saloranta & Andersen 2004) |
-|\2. “MyLake (Multi-year simulation model for Lake thermo- and phytoplankton dynamics) is a one-dimensional process-based model code for simulation of daily 1) vertical distribution of lake water temperature and thus stratification, 2) evolution of seasonal lake ice and snow cover, and 3) phosphorus-phytoplankton dynamics. MyLake has a relatively simple and transparent model structure, it is easy to set up, and is suitable both for making predictions and scenarios, and to be used as an investigative tool. Short runtime allows application of comprehensive sensitivity and uncertainty analysis as well as simulation of a large number of lakes or over long periods (decades). MyLake aims to include only the most significant physical, chemical and biological processes in a well-balanced and robust way.”
+|\2. _“MyLake (Multi-year simulation model for Lake thermo- and phytoplankton dynamics) is a one-dimensional process-based model code for simulation of daily 1) vertical distribution of lake water temperature and thus stratification, 2) evolution of seasonal lake ice and snow cover, and 3) phosphorus-phytoplankton dynamics. MyLake has a relatively simple and transparent model structure, it is easy to set up, and is suitable both for making predictions and scenarios, and to be used as an investigative tool. Short runtime allows application of comprehensive sensitivity and uncertainty analysis as well as simulation of a large number of lakes or over long periods (decades). MyLake aims to include only the most significant physical, chemical and biological processes in a well-balanced and robust way.”_
 (Saloranta & Andersen 2004) |
 | Link to website/manual | "Model Source Code":https://github.com/biogeochemistry/MyLake_public
-"Manual":https://niva.brage.unit.no/niva-xmlui/handle/11250/212445
-|
+"Manual":https://niva.brage.unit.no/niva-xmlui/handle/11250/212445|
 |_\2. Model characteristics |
 | Input variables | *Obligatory*: - Lake morphometry and initial profiles
 - Meteorological forcing (air temperature, air pressure, wind speed, relative humidity, precipitation, irradiance)
-- Inflow loadings (water volume, particulates, total nutrients)
-
+- Inflow loadings (water volume, particulates, total nutrients) 
 *Optional*:|
 | Input file format  | .xls
 Other, namely: MyLake v2.0 requires .txt|
