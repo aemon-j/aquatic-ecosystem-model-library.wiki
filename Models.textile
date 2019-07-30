@@ -4,8 +4,8 @@
 | Hydrodynamics (water temperature only) | "air2water":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/air2water|
 | Hydrodynamics |"DYRESM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/DYRESM|
 | Hydrodynamics |"GLM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GLM|
-| Hydrodynamics |"Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat|
 | Hydrodynamics |"GOTM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GOTM|
+| Hydrodynamics |"Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat|
 | Chemistry & Biology |"FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake|
 | Chemistry & Biology |"AED2":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/AED2|
 | Chemistry & Biology |"PCLake/PCLake+":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/PCLake-&-PCLake|
