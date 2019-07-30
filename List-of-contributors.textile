@@ -3,6 +3,7 @@ Because we know that it's a lot of work, we are thankful to everybody contributi
 - air2water entry: Iestyn Woolway
 - PCLake entry: Annette Janssen & Sven Teurlincx
 - MyLake entry: Rachel Pilla
+- GOTM entry: Tadhg Moore
 
 
 *Core group model library (AEMON-J)*
