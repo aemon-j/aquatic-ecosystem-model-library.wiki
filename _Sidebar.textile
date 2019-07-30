@@ -10,6 +10,7 @@
 * "DYRESM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/DYRESM
 * "FABM-PCLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/FABM-PCLake
 * FLake
+* "GOTM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GOTM
 * "GLM":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/GLM
 * "MyLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MyLake
 * "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS
