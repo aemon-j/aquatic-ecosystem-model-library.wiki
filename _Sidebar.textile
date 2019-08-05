@@ -15,6 +15,5 @@
 * "MyLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MyLake
 * "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS
 * "PCLake/PCLake+":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/PCLake-&-PCLake
-* SALMO
+* "SALMO":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/SALMO
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
-
