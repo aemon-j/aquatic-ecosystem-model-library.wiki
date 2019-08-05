@@ -4,7 +4,7 @@ Because we know that it's a lot of work, we are thankful to everybody contributi
 - PCLake entry: Annette Janssen & Sven Teurlincx
 - MyLake entry: Rachel Pilla
 - GOTM entry: Tadhg Moore
-
+- SALMO entry: Thomas Petzoldt
 
 *Core group model library (AEMON-J)*
 Jorrit Mesman, University of Geneva, Switzerland
