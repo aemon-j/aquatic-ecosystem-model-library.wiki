@@ -8,7 +8,7 @@
 | Still maintained | Yes, by: T. Petzoldt |
 |_\2. Model structure  |
 |\2. Needs compilation, Executables are available |
-|\2. 1D  |
+|\2. 0D, 1D  |
 |_\2. Model description |
 | Model objective| Eutrophication |
 | Specific application | Management of drinking water reservoirs (nutrients, biomanipulation, destratification), climate change. |
