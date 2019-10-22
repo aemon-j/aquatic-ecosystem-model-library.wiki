@@ -6,13 +6,12 @@
 | Supported platforms  | Windows, Mac, Linux|
 | Programming Language  | MATLAB|
 | Still maintained | Yes, by: Raoul-Marie Couture (et al.) |
-| Most recent version  |MyLake v1.2 (public); MyLake v2.0 & MyLake-C |
+| Most recent version  |MyLake v1.2 (public); MyLake v2.0 (+ sediment) & MyLake-C (+ CH4) |
 |_\2. Model structure  |
-|\2. Needs compilation |
 |\2. 1D  |
 |\2. Other: Flexible grid |
 |_\2. Model description |
-| Model objective| Investigate, predict, or test hypotheses related to lake hydrodynamics and ice cover |
+| Model objective|Investigate, predict, or test hypotheses related to processes controlling ice cover duration, lake hydrodynamics, and sediment-water interactions |
 | Specific application |“The MyLake lake model is best suited for applications having the following characteristics:
 1) the geometry of the lake basin lends itself to the 1D assumption, which neglects lateral heterogeneity, or if you can accept the limitation of working with a single 1D profile;
 2) you favour short integration time over model complexity;
@@ -45,43 +44,90 @@ D) Update snow density
 9) Check for supercooled layers and turn them into (initial) ice
 10) Save results to output matrices
 *(Return to Start)*
-(Table 1, from Saloranta & Andersen 2004) |
-|\2. _“MyLake (Multi-year simulation model for Lake thermo- and phytoplankton dynamics) is a one-dimensional process-based model code for simulation of daily 1) vertical distribution of lake water temperature and thus stratification, 2) evolution of seasonal lake ice and snow cover, and 3) phosphorus-phytoplankton dynamics. MyLake has a relatively simple and transparent model structure, it is easy to set up, and is suitable both for making predictions and scenarios, and to be used as an investigative tool. Short runtime allows application of comprehensive sensitivity and uncertainty analysis as well as simulation of a large number of lakes or over long periods (decades). MyLake aims to include only the most significant physical, chemical and biological processes in a well-balanced and robust way.”_
-(Saloranta & Andersen 2004) |
-| Link to website/manual | "Model Source Code":https://github.com/biogeochemistry/MyLake_public
-"Manual":https://niva.brage.unit.no/niva-xmlui/handle/11250/212445|
+(Saloranta & Andersen 2007, Markelov et al. 2019)|
+|\2. MyLake (Multi-year simulation model for Lake thermo- and phytoplankton dynamics) is a one-dimensional process-based lake model coded in Matlab whose initial release was developed in 2007 by Tuomo Saloranta and Tom Andersen at the Norwegian Institute of Water Research. It has a relatively simple and transparent model structure, it is easy to set up, and is suitable both for making predictions and scenarios, and to be used as an investigative tool. Short runtime allows application of comprehensive sensitivity and uncertainty analysis as well as simulation of a large number of lakes or over long periods (decades). MyLake aims to include only the most significant physical, chemical and biological processes in a well-balanced and robust way (Saloranta & Andersen 2007). 
+
+The model is available as an open-source project via GitHub. Published versions are made public and unpublished version accessible via password. As of Fall 2019, three institutions now contribute to the code: i) the Norwegian Institute for Water Research, Norway, ii) Laval University, Canada, and ii) the University of Helsinki, Finland. 
+
+Being an open source project, the MyLake code has been forked and adapted to suit a project’s needs. There are thus several existing branches, which are collected in a suite of repositories at github.com/biogeochemistry. Here we identify three versions of MyLake that are actively used or developed:  
+
+            i) 1.12 refers to the Mylake model as it was first written by Saloranta and Andersen (2007). MyLake 1.12 is for the simulation of daily 1) vertical distribution of lake water temperature and thus stratification, 2) evolution of seasonal lake ice and snow cover, and 3) phosphorus-phytoplankton dynamics. It contains a simple sediment box-model. When only hydrodynamic and ice cover simulations are necessary, this version is recommended with sediment and phytoplankton module turned off. 
+
+            ii) Version 2.0 refers to the model with extended biogeochemical reaction network ( N, O, P, Mn, Fe, Al, Ca, Si, S, pH) and process-based sediment diagenesis with a focus on redox processes. It builds on version 1.12 and adds simulation of daily 1) distribution of geochemical species, 2) fluxes across the sediment-water interface, 3) vertical distribution of geochemical species in the sediment and porewater. For simulation focussing on oxygen dynamics, either the diagenetic module or a simpler fixed-k sediment oxygen demand module can be used. 
+
+            iii) Version C refers to the model with extended gas exchange models for O, CO2 and CH4 with a focus on DOC cycling. It builds on version 1.12 and adds simulation of daily distribution of dissolved cases according to user-selectable gas exchange models. 
+
+Links to the source code and manuals for those versions are given below. |
+| Link to website/manual | Version 1.12
+"Code":https://github.com/biogeochemistry/MyLake_public
+"Manual": https://niva.brage.unit.no/niva-xmlui/handle/11250/212445
+Version 2 : 
+"Code":https://github.com/biogeochemistry/MyLake-v2.0
+Manual: Under review
+Version C :
+"Code":https://github.com/biogeochemistry/MyLake_C
+"Manual":https://github.com/biogeochemistry/MyLake_C/blob/MyLake_C-gtsv/MyLake_C_manual_june_2019.pdf |
 |_\2. Model characteristics |
 | Input variables | *Obligatory*: - Lake morphometry and initial profiles
 - Meteorological forcing (air temperature, air pressure, wind speed, relative humidity, precipitation, irradiance)
-- Inflow loadings (water volume, particulates, total nutrients) 
-*Optional*:|
+*Optional*: 
+- Inflow loadings (water volume, particulates, dissolved species)|
 | Input file format  | .xls
-Other, namely: MyLake v2.0 requires .txt|
-|Output variables  | - Temperature profile
-- Snow and ice cover (presence/absence, thickness, temperature)
-- Nutrient profiles 
-- Chlorophyll-a profile
-- Light attenuation profile
-- Sediment heat flux|
+Other, namely: MyLake v2.0 and vC requires .txt |
+|Output variables  | Added in v1.12
+    • Temperature profile
+    • Snow and ice cover (presence/absence, thickness, temperature)
+    • Chlorophyll-a profile
+    • Light attenuation profile
+    • Sediment heat flux
+
+Added in v2
+    • Dissolved oxygen and carbon dioxide
+    • Solid-phase and dissolved constituents 
+    • Sediment and porewater concentration profiles
+
+Added in vC
+    • Dissolved oxygen, carbon dioxide 
+    • Carbonate equilibria|
 | Output file format | Other, namely:  .mat (can be exported from MATLAB as .csv or other file format)                       |
-| Biogeochemical model components |- Nutrients:  inorganic P, particulate P
-- Phytoplankton:  phytoplankton biomass C, measured as chlorophyll-a and dissolved inorganic phosphorus (phosphate) P; fixed C:P composition
-- Zooplankton:  not included in model|
+| Biogeochemical model components |    • Nutrients:  inorganic P, particulate P, dissolved nitrate
+    • Phytoplankton:  phytoplankton biomass C, measured as chlorophyll-a and dissolved inorganic phosphorus (phosphate) P; fixed C:N:P composition
+    • Zooplankton:  not included in model
+    • Geochemistry: N, Mn, Fe, Al, Ca, S, Si|
 |Model structure/mathematical framework | Partial differential equations|
 | Temporal resolution | Daily|
 | Minimal spatial resolution | 0.5 m|
 | Variables needing calibration | - Primary:  water temperature (dissolved oxygen in v2.0)
 - Additional:  nutrients, chlorophyll-a|
 |\2. Has successfully been used in |
-| Climate Change Scenario | "Couture et al. 2015":https://doi.org/10.1002/2015JG003065
+| Climate Change Scenario | "Couture et al. 2014":https://doi.org/10.1039/C3EM00630A
+"Couture et al. 2015":https://doi.org/10.1002/2015JG003065
 "Kiuru et al. 2018":https://doi.org/10.1029/2018JG004585|
-| Oligotrophic water| "unpublished application":https://github.com/biogeochemistry/MyLake-Giles |
-| Mesotrophic water| "Kiuru et al. 2018":https://doi.org/10.1029/2018JG004585|
-| Has coding for| Ice dynamics, sediment heat flux, sediment dynamics|
+| Oligotrophic water| "Pilla et al. (in prep.)":https://github.com/biogeochemistry/MyLake-Giles |
+| Mesotrophic water| "Kiuru et al. 2019":https://www.biogeosciences.net/16/3297/2019/
+"Kiuru et al. 2018":https://doi.org/10.1029/2018JG004585|
+| Eutrophic water | "Markelov et al. (under review)":https://github.com/biogeochemistry/MyLake_v2_Vansjo
+"Couture et al. 2018":https://doi.org/10.1016/j.scitotenv.2017.11.303
+"Couture et al. 2014":https://doi.org/10.1039/C3EM00630A|
+| Management Support | "Moe et al. 2019":https://doi.org/10.3390/w11091767
+"Moe et al. 2016":https://doi.org/10.1016/j.ecolmodel.2016.07.004 |
+| Which institutes have applied the model | Norwegian Institute for Water Research (NIVA)
+Norwegian Technical University (NTNU)
+University of Oslo
+Finnish Environmental Institute (SYKE)
+University of Helsinki 
+Swedish Agricultural University (SLU)
+University of Waterloo
+Laval University 
+University of Québec INRS-ETE |
+| Has coding for| Ice dynamics, sediment heat flux, sediment dynamics, phytoplankton biomass|
 |_\2. Accessibility |
 |\2. Open-Source, Open-to-use, Test cases available|
-| Available tools for pre- and post-processing | Some exemplary tools from individual applications available at https://github.com/biogeochemistry |
-| Support | "Support":https://niva.brage.unit.no/niva-xmlui/handle/11250/212445|
+| Available tools for pre- and post-processing | Some exemplary tools from individual applications available at https://github.com/biogeochemistry
+Users have made available tools in Python, R and Matlab for optimisation and post-processing |
+| Support | GitHub “issues” and “wiki” at https://github.com/biogeochemistry|
+| Can be coupled to the following models| INCA-Phosphorus, INCA-Carbon, PERSiST
+Simply-P |
 | How can someone get access to this model| To gain access to the Mylake private GitHub send your github username to: raoul.couture@chm.ulaval.ca|
 |_\2. Miscellaneous|
 | Comments | Development of new versions and revisions often occur in parallel due to the open source nature of the model. The MyLake GitHub keeps these rather up-to-date with relevant applications, publications, and manuals for new versions.|
@@ -89,12 +135,15 @@ Other, namely: MyLake v2.0 requires .txt|
 | Links | "Manual (v1.2)":https://niva.brage.unit.no/niva-xmlui/handle/11250/212445
 "MyLake GitHub":https://github.com/biogeochemistry
 "Toolbox (Couture & Tominaga 2016)":http://eprints.dkit.ie/537/|
-|_\2. *Form was updated: 2019-07-22* |
+|_\2. *Form was updated: 2019-09-06* |
 
 Reference list:
 
-"Saloranta & Andersen 2007":https://doi.org/10.1016/j.ecolmodel.2007.03.018)
-"Gebre et al. 2014":https://doi:10.5194/tc-8-1589-2014
-"Couture et al. 2015":https://doi.org/10.1002/2015JG003065
-"Kiuru et al. 2018":https://doi.org/10.1029/2018JG004585
-"Couture et al. 2018":https://doi.org/10.1016/j.scitotenv.2017.11.303
+    • Saloranta & Andersen 2007 (https://doi.org/10.1016/j.ecolmodel.2007.03.018)
+    • Gebre et al. 2014 (doi:10.5194/tc-8-1589-2014)
+    • Kiuru et al. 2019 (https://www.biogeosciences.net/16/3297/2019/)
+    • Kiuru et al. 2018 (https://doi.org/10.1029/2018JG004585)
+    • Couture et al. 2018 (https://doi.org/10.1016/j.scitotenv.2017.11.303)
+    • Couture et al. 2014 (https://doi.org/10.1039/C3EM00630A)
+    • Moe et al. 2019 (https://doi.org/10.3390/w11091767) 
+    • Moe et al. 2016 (https://doi.org/10.1016/j.ecolmodel.2016.07.004)
