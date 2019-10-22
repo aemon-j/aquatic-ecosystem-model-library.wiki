@@ -131,11 +131,11 @@ Simply-P |
 
 Reference list:
 
-    • Saloranta & Andersen 2007 (https://doi.org/10.1016/j.ecolmodel.2007.03.018)
-    • Gebre et al. 2014 (doi:10.5194/tc-8-1589-2014)
-    • Kiuru et al. 2019 (https://www.biogeosciences.net/16/3297/2019/)
-    • Kiuru et al. 2018 (https://doi.org/10.1029/2018JG004585)
-    • Couture et al. 2018 (https://doi.org/10.1016/j.scitotenv.2017.11.303)
-    • Couture et al. 2014 (https://doi.org/10.1039/C3EM00630A)
-    • Moe et al. 2019 (https://doi.org/10.3390/w11091767) 
-    • Moe et al. 2016 (https://doi.org/10.1016/j.ecolmodel.2016.07.004)
+    • "Saloranta & Andersen 2007":https://doi.org/10.1016/j.ecolmodel.2007.03.018"
+    • "Gebre et al. 2014":doi:10.5194/tc-8-1589-2014"
+    • "Kiuru et al. 2019":https://www.biogeosciences.net/16/3297/2019/"
+    • "Kiuru et al. 2018":https://doi.org/10.1029/2018JG004585"
+    • "Couture et al. 2018":https://doi.org/10.1016/j.scitotenv.2017.11.303"
+    • "Couture et al. 2014":https://doi.org/10.1039/C3EM00630A"
+    • "Moe et al. 2019":https://doi.org/10.3390/w11091767"
+    • "Moe et al. 2016":https://doi.org/10.1016/j.ecolmodel.2016.07.004"
