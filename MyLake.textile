@@ -51,7 +51,6 @@ Being an open source project, the MyLake code has been forked and adapted to sui
             i) 1.12 refers to the Mylake model as it was first written by Saloranta and Andersen (2007). MyLake 1.12 is for the simulation of daily 1) vertical distribution of lake water temperature and thus stratification, 2) evolution of seasonal lake ice and snow cover, and 3) phosphorus-phytoplankton dynamics. It contains a simple sediment box-model. When only hydrodynamic and ice cover simulations are necessary, this version is recommended with sediment and phytoplankton module turned off. 
             ii) Version 2.0 refers to the model with extended biogeochemical reaction network ( N, O, P, Mn, Fe, Al, Ca, Si, S, pH) and process-based sediment diagenesis with a focus on redox processes. It builds on version 1.12 and adds simulation of daily 1) distribution of geochemical species, 2) fluxes across the sediment-water interface, 3) vertical distribution of geochemical species in the sediment and porewater. For simulation focussing on oxygen dynamics, either the diagenetic module or a simpler fixed-k sediment oxygen demand module can be used. 
             iii) Version C refers to the model with extended gas exchange models for O, CO2 and CH4 with a focus on DOC cycling. It builds on version 1.12 and adds simulation of daily distribution of dissolved cases according to user-selectable gas exchange models. 
-
 Links to the source code and manuals for those versions are given below. |
 | Link to website/manual | Version 1.12
 "Code":https://github.com/biogeochemistry/MyLake_public
@@ -75,12 +74,10 @@ Other, namely: MyLake v2.0 and vC requires .txt |
     • Chlorophyll-a profile
     • Light attenuation profile
     • Sediment heat flux
-
 Added in v2
     • Dissolved oxygen and carbon dioxide
     • Solid-phase and dissolved constituents 
     • Sediment and porewater concentration profiles
-
 Added in vC
     • Dissolved oxygen, carbon dioxide 
     • Carbonate equilibria|
