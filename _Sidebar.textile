@@ -17,3 +17,4 @@
 * "PCLake/PCLake+":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/PCLake-&-PCLake
 * "SALMO":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/SALMO
 * "Simstrat":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/Simstrat
+* "WET":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/WET
