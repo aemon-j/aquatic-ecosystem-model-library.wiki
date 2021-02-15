@@ -10,5 +10,6 @@
 | Chemistry & Biology |"AED2":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/AED2|
 | Chemistry & Biology |"PCLake/PCLake+":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/PCLake-&-PCLake|
 | Chemistry & Biology | "SALMO":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/SALMO |
+| Chemistry & Biology | "WET":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/WET |
 |Hydrodynamics, Chemistry & Biology | "MyLake":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MyLake |
 | Catchment | "MONERIS":https://github.com/aemon-j/aquatic-ecosystem-model-library/wiki/MONERIS |
