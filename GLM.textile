@@ -6,7 +6,7 @@
 | Supported platforms  | Windows, Mac, Linux|
 | Programming Language  | C|
 | Still maintained | Yes, by: AED research group, University of Western Australia & Broader community |
-| Most recent version  |GLM V3.0 BETA, 2019 |
+| Most recent version  |GLM V3.1.1 2020 |
 |_\2. Model structure  |
 |\2. Executables are available |
 |\2. 1D  |
