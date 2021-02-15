@@ -5,6 +5,7 @@ Because we know that it's a lot of work, we are thankful to everybody contributi
 - MyLake entry: Rachel Pilla & Raoul-Marie Couture 
 - GOTM entry: Tadhg Moore
 - SALMO entry: Thomas Petzoldt
+- WET entry: Tobias Andersen
 
 *Core group model library (AEMON-J)*
 Jorrit Mesman, University of Geneva, Switzerland
